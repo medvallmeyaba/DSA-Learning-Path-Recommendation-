@@ -1,0 +1,1001 @@
+Student_ID,Current_Topic,Level,Score,Score_Out_Of,Attempts,Time_Spent_Min,Mastery_Level,Status,Feedback,Recommended_Next_Topic,Recommended_Level
+S0001,Strings,2,0.3,10,3,41,0.03,Repeat,Poor - Not Good,Strings,2
+S0002,Queues,4,1.4,10,1,96,0.14,Repeat,Poor - Not Good,Queues,4
+S0003,Trees,9,0.9,10,4,14,0.09,Repeat,Poor - Not Good,Trees,9
+S0004,Arrays,1,0.9,10,2,74,0.09,Repeat,Poor - Not Good,Arrays,1
+S0005,Graphs,10,0.3,10,2,101,0.03,Repeat,Poor - Not Good,Graphs,10
+S0006,Trees,9,4.2,10,4,85,0.42,Repeat,Poor - Not Good,Trees,9
+S0007,Linked List,5,8.1,10,1,107,0.81,Advance,Excellent,Recursion,6
+S0008,Stacks,3,7.0,10,3,45,0.7,Repeat,Good - Need Improvement,Stacks,3
+S0009,Stacks,3,2.2,10,3,23,0.22,Repeat,Poor - Not Good,Stacks,3
+S0010,Strings,2,3.8,10,3,118,0.38,Repeat,Poor - Not Good,Strings,2
+S0011,Recursion,6,6.0,10,1,103,0.6,Repeat,Good - Need Improvement,Recursion,6
+S0012,Sorting,8,5.4,10,4,20,0.54,Repeat,Good - Need Improvement,Sorting,8
+S0013,Trees,9,2.9,10,5,120,0.29,Repeat,Poor - Not Good,Trees,9
+S0014,Recursion,6,5.8,10,1,15,0.58,Repeat,Good - Need Improvement,Recursion,6
+S0015,Queues,4,7.7,10,1,119,0.77,Repeat,Good - Need Improvement,Queues,4
+S0016,Queues,4,8.7,10,4,45,0.87,Advance,Excellent,Linked List,5
+S0017,Sorting,8,6.4,10,3,30,0.64,Repeat,Good - Need Improvement,Sorting,8
+S0018,Recursion,6,3.6,10,3,99,0.36,Repeat,Poor - Not Good,Recursion,6
+S0019,Strings,2,6.1,10,2,78,0.61,Repeat,Good - Need Improvement,Strings,2
+S0020,Queues,4,1.6,10,4,44,0.16,Repeat,Poor - Not Good,Queues,4
+S0021,Trees,9,2.2,10,3,117,0.22,Repeat,Poor - Not Good,Trees,9
+S0022,Arrays,1,2.3,10,1,113,0.23,Repeat,Poor - Not Good,Arrays,1
+S0023,Recursion,6,4.0,10,1,37,0.4,Repeat,Poor - Not Good,Recursion,6
+S0024,Graphs,10,8.8,10,3,37,0.88,Advance,Excellent,Graphs,10
+S0025,Sorting,8,4.0,10,4,28,0.4,Repeat,Poor - Not Good,Sorting,8
+S0026,Linked List,5,1.4,10,5,78,0.14,Repeat,Poor - Not Good,Linked List,5
+S0027,Linked List,5,7.5,10,4,84,0.75,Repeat,Good - Need Improvement,Linked List,5
+S0028,Searching,7,3.6,10,2,75,0.36,Repeat,Poor - Not Good,Searching,7
+S0029,Sorting,8,0.9,10,1,120,0.09,Repeat,Poor - Not Good,Sorting,8
+S0030,Strings,2,1.5,10,2,111,0.15,Repeat,Poor - Not Good,Strings,2
+S0031,Searching,7,6.0,10,4,58,0.6,Repeat,Good - Need Improvement,Searching,7
+S0032,Graphs,10,10.0,10,5,42,1.0,Advance,Excellent,Graphs,10
+S0033,Trees,9,8.6,10,1,97,0.86,Advance,Excellent,Graphs,10
+S0034,Strings,2,6.8,10,5,106,0.68,Repeat,Good - Need Improvement,Strings,2
+S0035,Linked List,5,7.7,10,3,24,0.77,Repeat,Good - Need Improvement,Linked List,5
+S0036,Linked List,5,4.3,10,4,10,0.43,Repeat,Poor - Not Good,Linked List,5
+S0037,Linked List,5,9.7,10,2,74,0.97,Advance,Excellent,Recursion,6
+S0038,Strings,2,8.7,10,3,117,0.87,Advance,Excellent,Stacks,3
+S0039,Trees,9,6.1,10,2,57,0.61,Repeat,Good - Need Improvement,Trees,9
+S0040,Stacks,3,5.4,10,5,10,0.54,Repeat,Good - Need Improvement,Stacks,3
+S0041,Graphs,10,3.2,10,1,24,0.32,Repeat,Poor - Not Good,Graphs,10
+S0042,Recursion,6,8.8,10,3,40,0.88,Advance,Excellent,Searching,7
+S0043,Arrays,1,2.4,10,5,20,0.24,Repeat,Poor - Not Good,Arrays,1
+S0044,Strings,2,7.3,10,1,107,0.73,Repeat,Good - Need Improvement,Strings,2
+S0045,Trees,9,7.7,10,2,94,0.77,Repeat,Good - Need Improvement,Trees,9
+S0046,Sorting,8,9.5,10,2,43,0.95,Advance,Excellent,Trees,9
+S0047,Trees,9,8.7,10,4,37,0.87,Advance,Excellent,Graphs,10
+S0048,Trees,9,7.6,10,2,101,0.76,Repeat,Good - Need Improvement,Trees,9
+S0049,Linked List,5,4.0,10,3,66,0.4,Repeat,Poor - Not Good,Linked List,5
+S0050,Trees,9,4.5,10,2,38,0.45,Repeat,Poor - Not Good,Trees,9
+S0051,Strings,2,3.4,10,5,80,0.34,Repeat,Poor - Not Good,Strings,2
+S0052,Queues,4,5.9,10,1,19,0.59,Repeat,Good - Need Improvement,Queues,4
+S0053,Arrays,1,2.3,10,1,120,0.23,Repeat,Poor - Not Good,Arrays,1
+S0054,Recursion,6,0.7,10,2,45,0.07,Repeat,Poor - Not Good,Recursion,6
+S0055,Sorting,8,2.1,10,2,102,0.21,Repeat,Poor - Not Good,Sorting,8
+S0056,Graphs,10,5.8,10,2,110,0.58,Repeat,Good - Need Improvement,Graphs,10
+S0057,Sorting,8,8.1,10,2,22,0.81,Advance,Excellent,Trees,9
+S0058,Strings,2,6.6,10,3,64,0.66,Repeat,Good - Need Improvement,Strings,2
+S0059,Searching,7,4.7,10,1,96,0.47,Repeat,Poor - Not Good,Searching,7
+S0060,Strings,2,0.6,10,3,112,0.06,Repeat,Poor - Not Good,Strings,2
+S0061,Strings,2,2.5,10,2,78,0.25,Repeat,Poor - Not Good,Strings,2
+S0062,Sorting,8,1.4,10,2,45,0.14,Repeat,Poor - Not Good,Sorting,8
+S0063,Sorting,8,2.5,10,1,66,0.25,Repeat,Poor - Not Good,Sorting,8
+S0064,Trees,9,1.0,10,5,117,0.1,Repeat,Poor - Not Good,Trees,9
+S0065,Arrays,1,9.7,10,2,31,0.97,Advance,Excellent,Strings,2
+S0066,Searching,7,4.9,10,2,120,0.49,Repeat,Poor - Not Good,Searching,7
+S0067,Searching,7,9.0,10,2,58,0.9,Advance,Excellent,Sorting,8
+S0068,Arrays,1,9.9,10,3,110,0.99,Advance,Excellent,Strings,2
+S0069,Sorting,8,2.9,10,5,94,0.29,Repeat,Poor - Not Good,Sorting,8
+S0070,Sorting,8,1.5,10,3,37,0.15,Repeat,Poor - Not Good,Sorting,8
+S0071,Arrays,1,5.8,10,5,17,0.58,Repeat,Good - Need Improvement,Arrays,1
+S0072,Recursion,6,0.6,10,5,71,0.06,Repeat,Poor - Not Good,Recursion,6
+S0073,Trees,9,9.2,10,5,30,0.92,Advance,Excellent,Graphs,10
+S0074,Arrays,1,9.6,10,1,118,0.96,Advance,Excellent,Strings,2
+S0075,Stacks,3,0.7,10,1,96,0.07,Repeat,Poor - Not Good,Stacks,3
+S0076,Queues,4,4.0,10,5,41,0.4,Repeat,Poor - Not Good,Queues,4
+S0077,Graphs,10,5.9,10,5,20,0.59,Repeat,Good - Need Improvement,Graphs,10
+S0078,Searching,7,6.6,10,5,76,0.66,Repeat,Good - Need Improvement,Searching,7
+S0079,Recursion,6,9.3,10,2,95,0.93,Advance,Excellent,Searching,7
+S0080,Recursion,6,2.4,10,4,26,0.24,Repeat,Poor - Not Good,Recursion,6
+S0081,Linked List,5,4.6,10,1,11,0.46,Repeat,Poor - Not Good,Linked List,5
+S0082,Sorting,8,6.2,10,5,22,0.62,Repeat,Good - Need Improvement,Sorting,8
+S0083,Strings,2,5.4,10,5,43,0.54,Repeat,Good - Need Improvement,Strings,2
+S0084,Stacks,3,9.3,10,1,41,0.93,Advance,Excellent,Queues,4
+S0085,Recursion,6,2.8,10,4,116,0.28,Repeat,Poor - Not Good,Recursion,6
+S0086,Trees,9,7.0,10,5,113,0.7,Repeat,Good - Need Improvement,Trees,9
+S0087,Trees,9,0.1,10,5,48,0.01,Repeat,Poor - Not Good,Trees,9
+S0088,Strings,2,9.4,10,2,43,0.94,Advance,Excellent,Stacks,3
+S0089,Strings,2,8.9,10,5,29,0.89,Advance,Excellent,Stacks,3
+S0090,Linked List,5,2.8,10,2,101,0.28,Repeat,Poor - Not Good,Linked List,5
+S0091,Recursion,6,2.0,10,3,74,0.2,Repeat,Poor - Not Good,Recursion,6
+S0092,Sorting,8,2.5,10,1,21,0.25,Repeat,Poor - Not Good,Sorting,8
+S0093,Searching,7,8.3,10,1,10,0.83,Advance,Excellent,Sorting,8
+S0094,Recursion,6,7.7,10,3,30,0.77,Repeat,Good - Need Improvement,Recursion,6
+S0095,Sorting,8,5.5,10,4,81,0.55,Repeat,Good - Need Improvement,Sorting,8
+S0096,Arrays,1,1.1,10,2,79,0.11,Repeat,Poor - Not Good,Arrays,1
+S0097,Arrays,1,8.3,10,5,80,0.83,Advance,Excellent,Strings,2
+S0098,Stacks,3,4.3,10,1,49,0.43,Repeat,Poor - Not Good,Stacks,3
+S0099,Recursion,6,9.0,10,1,55,0.9,Advance,Excellent,Searching,7
+S0100,Queues,4,6.8,10,1,55,0.68,Repeat,Good - Need Improvement,Queues,4
+S0101,Trees,9,8.8,10,4,89,0.88,Advance,Excellent,Graphs,10
+S0102,Stacks,3,9.3,10,2,120,0.93,Advance,Excellent,Queues,4
+S0103,Stacks,3,9.8,10,2,62,0.98,Advance,Excellent,Queues,4
+S0104,Arrays,1,1.8,10,3,110,0.18,Repeat,Poor - Not Good,Arrays,1
+S0105,Searching,7,8.0,10,2,44,0.8,Advance,Excellent,Sorting,8
+S0106,Stacks,3,7.9,10,1,58,0.79,Repeat,Good - Need Improvement,Stacks,3
+S0107,Arrays,1,8.6,10,2,35,0.86,Advance,Excellent,Strings,2
+S0108,Sorting,8,3.5,10,2,38,0.35,Repeat,Poor - Not Good,Sorting,8
+S0109,Arrays,1,6.6,10,4,52,0.66,Repeat,Good - Need Improvement,Arrays,1
+S0110,Linked List,5,8.6,10,3,54,0.86,Advance,Excellent,Recursion,6
+S0111,Trees,9,4.0,10,5,52,0.4,Repeat,Poor - Not Good,Trees,9
+S0112,Arrays,1,1.2,10,3,32,0.12,Repeat,Poor - Not Good,Arrays,1
+S0113,Graphs,10,9.6,10,3,14,0.96,Advance,Excellent,Graphs,10
+S0114,Strings,2,6.0,10,3,103,0.6,Repeat,Good - Need Improvement,Strings,2
+S0115,Recursion,6,4.4,10,5,24,0.44,Repeat,Poor - Not Good,Recursion,6
+S0116,Searching,7,9.0,10,2,42,0.9,Advance,Excellent,Sorting,8
+S0117,Arrays,1,7.1,10,1,76,0.71,Repeat,Good - Need Improvement,Arrays,1
+S0118,Trees,9,6.9,10,2,56,0.69,Repeat,Good - Need Improvement,Trees,9
+S0119,Searching,7,0.7,10,3,89,0.07,Repeat,Poor - Not Good,Searching,7
+S0120,Recursion,6,6.6,10,1,102,0.66,Repeat,Good - Need Improvement,Recursion,6
+S0121,Linked List,5,5.1,10,4,51,0.51,Repeat,Good - Need Improvement,Linked List,5
+S0122,Searching,7,7.0,10,5,26,0.7,Repeat,Good - Need Improvement,Searching,7
+S0123,Queues,4,4.2,10,4,96,0.42,Repeat,Poor - Not Good,Queues,4
+S0124,Stacks,3,6.2,10,3,61,0.62,Repeat,Good - Need Improvement,Stacks,3
+S0125,Trees,9,8.3,10,3,46,0.83,Advance,Excellent,Graphs,10
+S0126,Queues,4,4.3,10,5,87,0.43,Repeat,Poor - Not Good,Queues,4
+S0127,Recursion,6,4.6,10,4,96,0.46,Repeat,Poor - Not Good,Recursion,6
+S0128,Queues,4,5.1,10,2,94,0.51,Repeat,Good - Need Improvement,Queues,4
+S0129,Strings,2,2.8,10,5,52,0.28,Repeat,Poor - Not Good,Strings,2
+S0130,Strings,2,8.2,10,2,96,0.82,Advance,Excellent,Stacks,3
+S0131,Linked List,5,2.2,10,2,28,0.22,Repeat,Poor - Not Good,Linked List,5
+S0132,Arrays,1,0.5,10,4,88,0.05,Repeat,Poor - Not Good,Arrays,1
+S0133,Strings,2,4.6,10,5,34,0.46,Repeat,Poor - Not Good,Strings,2
+S0134,Searching,7,4.9,10,2,28,0.49,Repeat,Poor - Not Good,Searching,7
+S0135,Arrays,1,8.9,10,1,109,0.89,Advance,Excellent,Strings,2
+S0136,Searching,7,2.2,10,5,69,0.22,Repeat,Poor - Not Good,Searching,7
+S0137,Arrays,1,5.6,10,1,68,0.56,Repeat,Good - Need Improvement,Arrays,1
+S0138,Stacks,3,8.0,10,5,81,0.8,Advance,Excellent,Queues,4
+S0139,Graphs,10,3.2,10,4,88,0.32,Repeat,Poor - Not Good,Graphs,10
+S0140,Trees,9,4.3,10,5,67,0.43,Repeat,Poor - Not Good,Trees,9
+S0141,Stacks,3,7.4,10,4,67,0.74,Repeat,Good - Need Improvement,Stacks,3
+S0142,Linked List,5,7.5,10,3,108,0.75,Repeat,Good - Need Improvement,Linked List,5
+S0143,Trees,9,4.8,10,2,45,0.48,Repeat,Poor - Not Good,Trees,9
+S0144,Sorting,8,0.8,10,3,40,0.08,Repeat,Poor - Not Good,Sorting,8
+S0145,Linked List,5,3.4,10,5,20,0.34,Repeat,Poor - Not Good,Linked List,5
+S0146,Stacks,3,1.5,10,4,98,0.15,Repeat,Poor - Not Good,Stacks,3
+S0147,Stacks,3,7.1,10,1,63,0.71,Repeat,Good - Need Improvement,Stacks,3
+S0148,Searching,7,3.3,10,4,63,0.33,Repeat,Poor - Not Good,Searching,7
+S0149,Arrays,1,2.1,10,4,59,0.21,Repeat,Poor - Not Good,Arrays,1
+S0150,Graphs,10,9.5,10,1,119,0.95,Advance,Excellent,Graphs,10
+S0151,Graphs,10,3.8,10,1,55,0.38,Repeat,Poor - Not Good,Graphs,10
+S0152,Linked List,5,7.5,10,4,78,0.75,Repeat,Good - Need Improvement,Linked List,5
+S0153,Trees,9,8.0,10,2,72,0.8,Advance,Excellent,Graphs,10
+S0154,Queues,4,2.7,10,4,13,0.27,Repeat,Poor - Not Good,Queues,4
+S0155,Searching,7,3.4,10,4,102,0.34,Repeat,Poor - Not Good,Searching,7
+S0156,Stacks,3,8.4,10,2,89,0.84,Advance,Excellent,Queues,4
+S0157,Trees,9,0.3,10,4,85,0.03,Repeat,Poor - Not Good,Trees,9
+S0158,Graphs,10,6.6,10,1,92,0.66,Repeat,Good - Need Improvement,Graphs,10
+S0159,Searching,7,1.4,10,4,33,0.14,Repeat,Poor - Not Good,Searching,7
+S0160,Arrays,1,2.6,10,3,37,0.26,Repeat,Poor - Not Good,Arrays,1
+S0161,Sorting,8,3.3,10,4,45,0.33,Repeat,Poor - Not Good,Sorting,8
+S0162,Searching,7,2.5,10,1,70,0.25,Repeat,Poor - Not Good,Searching,7
+S0163,Arrays,1,7.5,10,1,54,0.75,Repeat,Good - Need Improvement,Arrays,1
+S0164,Queues,4,6.5,10,1,106,0.65,Repeat,Good - Need Improvement,Queues,4
+S0165,Arrays,1,9.5,10,2,117,0.95,Advance,Excellent,Strings,2
+S0166,Arrays,1,6.2,10,2,26,0.62,Repeat,Good - Need Improvement,Arrays,1
+S0167,Sorting,8,6.7,10,5,37,0.67,Repeat,Good - Need Improvement,Sorting,8
+S0168,Sorting,8,7.0,10,3,31,0.7,Repeat,Good - Need Improvement,Sorting,8
+S0169,Graphs,10,6.1,10,1,109,0.61,Repeat,Good - Need Improvement,Graphs,10
+S0170,Stacks,3,9.6,10,1,84,0.96,Advance,Excellent,Queues,4
+S0171,Arrays,1,9.3,10,5,96,0.93,Advance,Excellent,Strings,2
+S0172,Searching,7,4.0,10,2,19,0.4,Repeat,Poor - Not Good,Searching,7
+S0173,Graphs,10,6.9,10,2,23,0.69,Repeat,Good - Need Improvement,Graphs,10
+S0174,Linked List,5,8.5,10,5,113,0.85,Advance,Excellent,Recursion,6
+S0175,Strings,2,8.0,10,5,110,0.8,Advance,Excellent,Stacks,3
+S0176,Arrays,1,3.5,10,4,94,0.35,Repeat,Poor - Not Good,Arrays,1
+S0177,Recursion,6,0.7,10,3,11,0.07,Repeat,Poor - Not Good,Recursion,6
+S0178,Searching,7,8.2,10,1,65,0.82,Advance,Excellent,Sorting,8
+S0179,Recursion,6,6.4,10,4,100,0.64,Repeat,Good - Need Improvement,Recursion,6
+S0180,Stacks,3,4.4,10,5,93,0.44,Repeat,Poor - Not Good,Stacks,3
+S0181,Linked List,5,6.2,10,5,109,0.62,Repeat,Good - Need Improvement,Linked List,5
+S0182,Sorting,8,4.6,10,5,44,0.46,Repeat,Poor - Not Good,Sorting,8
+S0183,Recursion,6,8.5,10,1,45,0.85,Advance,Excellent,Searching,7
+S0184,Sorting,8,2.4,10,4,82,0.24,Repeat,Poor - Not Good,Sorting,8
+S0185,Graphs,10,6.7,10,3,13,0.67,Repeat,Good - Need Improvement,Graphs,10
+S0186,Sorting,8,8.5,10,2,72,0.85,Advance,Excellent,Trees,9
+S0187,Queues,4,3.5,10,3,53,0.35,Repeat,Poor - Not Good,Queues,4
+S0188,Linked List,5,8.8,10,3,81,0.88,Advance,Excellent,Recursion,6
+S0189,Arrays,1,5.2,10,2,20,0.52,Repeat,Good - Need Improvement,Arrays,1
+S0190,Queues,4,7.2,10,4,81,0.72,Repeat,Good - Need Improvement,Queues,4
+S0191,Queues,4,6.9,10,4,67,0.69,Repeat,Good - Need Improvement,Queues,4
+S0192,Arrays,1,0.9,10,2,61,0.09,Repeat,Poor - Not Good,Arrays,1
+S0193,Queues,4,3.1,10,5,57,0.31,Repeat,Poor - Not Good,Queues,4
+S0194,Sorting,8,5.5,10,3,64,0.55,Repeat,Good - Need Improvement,Sorting,8
+S0195,Trees,9,3.3,10,4,44,0.33,Repeat,Poor - Not Good,Trees,9
+S0196,Linked List,5,2.5,10,1,102,0.25,Repeat,Poor - Not Good,Linked List,5
+S0197,Queues,4,3.2,10,5,107,0.32,Repeat,Poor - Not Good,Queues,4
+S0198,Stacks,3,1.9,10,4,45,0.19,Repeat,Poor - Not Good,Stacks,3
+S0199,Graphs,10,9.8,10,5,86,0.98,Advance,Excellent,Graphs,10
+S0200,Linked List,5,9.8,10,2,47,0.98,Advance,Excellent,Recursion,6
+S0201,Queues,4,3.6,10,3,11,0.36,Repeat,Poor - Not Good,Queues,4
+S0202,Trees,9,1.3,10,1,16,0.13,Repeat,Poor - Not Good,Trees,9
+S0203,Trees,9,2.9,10,2,91,0.29,Repeat,Poor - Not Good,Trees,9
+S0204,Sorting,8,1.0,10,1,83,0.1,Repeat,Poor - Not Good,Sorting,8
+S0205,Linked List,5,4.7,10,4,53,0.47,Repeat,Poor - Not Good,Linked List,5
+S0206,Stacks,3,9.7,10,3,120,0.97,Advance,Excellent,Queues,4
+S0207,Sorting,8,1.1,10,1,61,0.11,Repeat,Poor - Not Good,Sorting,8
+S0208,Sorting,8,0.7,10,1,29,0.07,Repeat,Poor - Not Good,Sorting,8
+S0209,Stacks,3,8.1,10,3,20,0.81,Advance,Excellent,Queues,4
+S0210,Queues,4,1.2,10,4,87,0.12,Repeat,Poor - Not Good,Queues,4
+S0211,Graphs,10,7.9,10,2,109,0.79,Repeat,Good - Need Improvement,Graphs,10
+S0212,Trees,9,3.8,10,4,48,0.38,Repeat,Poor - Not Good,Trees,9
+S0213,Graphs,10,9.9,10,3,82,0.99,Advance,Excellent,Graphs,10
+S0214,Graphs,10,0.6,10,1,107,0.06,Repeat,Poor - Not Good,Graphs,10
+S0215,Queues,4,6.3,10,3,94,0.63,Repeat,Good - Need Improvement,Queues,4
+S0216,Strings,2,1.6,10,2,80,0.16,Repeat,Poor - Not Good,Strings,2
+S0217,Strings,2,1.6,10,4,67,0.16,Repeat,Poor - Not Good,Strings,2
+S0218,Graphs,10,4.7,10,1,39,0.47,Repeat,Poor - Not Good,Graphs,10
+S0219,Linked List,5,7.1,10,4,19,0.71,Repeat,Good - Need Improvement,Linked List,5
+S0220,Queues,4,9.2,10,5,94,0.92,Advance,Excellent,Linked List,5
+S0221,Queues,4,4.3,10,5,38,0.43,Repeat,Poor - Not Good,Queues,4
+S0222,Stacks,3,9.1,10,2,19,0.91,Advance,Excellent,Queues,4
+S0223,Arrays,1,1.7,10,3,86,0.17,Repeat,Poor - Not Good,Arrays,1
+S0224,Graphs,10,9.2,10,4,25,0.92,Advance,Excellent,Graphs,10
+S0225,Sorting,8,6.9,10,4,44,0.69,Repeat,Good - Need Improvement,Sorting,8
+S0226,Trees,9,5.4,10,4,20,0.54,Repeat,Good - Need Improvement,Trees,9
+S0227,Graphs,10,0.4,10,4,104,0.04,Repeat,Poor - Not Good,Graphs,10
+S0228,Recursion,6,6.0,10,1,21,0.6,Repeat,Good - Need Improvement,Recursion,6
+S0229,Queues,4,9.6,10,5,85,0.96,Advance,Excellent,Linked List,5
+S0230,Arrays,1,10.0,10,3,83,1.0,Advance,Excellent,Strings,2
+S0231,Arrays,1,7.6,10,2,70,0.76,Repeat,Good - Need Improvement,Arrays,1
+S0232,Trees,9,6.5,10,3,33,0.65,Repeat,Good - Need Improvement,Trees,9
+S0233,Graphs,10,4.4,10,4,21,0.44,Repeat,Poor - Not Good,Graphs,10
+S0234,Sorting,8,3.5,10,3,51,0.35,Repeat,Poor - Not Good,Sorting,8
+S0235,Strings,2,8.6,10,3,62,0.86,Advance,Excellent,Stacks,3
+S0236,Sorting,8,2.9,10,4,114,0.29,Repeat,Poor - Not Good,Sorting,8
+S0237,Trees,9,0.4,10,1,50,0.04,Repeat,Poor - Not Good,Trees,9
+S0238,Linked List,5,3.2,10,4,120,0.32,Repeat,Poor - Not Good,Linked List,5
+S0239,Trees,9,8.2,10,1,94,0.82,Advance,Excellent,Graphs,10
+S0240,Trees,9,4.6,10,1,34,0.46,Repeat,Poor - Not Good,Trees,9
+S0241,Trees,9,3.6,10,4,90,0.36,Repeat,Poor - Not Good,Trees,9
+S0242,Sorting,8,7.6,10,2,44,0.76,Repeat,Good - Need Improvement,Sorting,8
+S0243,Trees,9,1.3,10,3,66,0.13,Repeat,Poor - Not Good,Trees,9
+S0244,Sorting,8,1.2,10,5,112,0.12,Repeat,Poor - Not Good,Sorting,8
+S0245,Queues,4,7.1,10,3,80,0.71,Repeat,Good - Need Improvement,Queues,4
+S0246,Arrays,1,5.5,10,1,38,0.55,Repeat,Good - Need Improvement,Arrays,1
+S0247,Strings,2,4.6,10,1,92,0.46,Repeat,Poor - Not Good,Strings,2
+S0248,Stacks,3,5.0,10,3,75,0.5,Repeat,Good - Need Improvement,Stacks,3
+S0249,Linked List,5,4.2,10,4,70,0.42,Repeat,Poor - Not Good,Linked List,5
+S0250,Queues,4,4.6,10,2,59,0.46,Repeat,Poor - Not Good,Queues,4
+S0251,Queues,4,9.2,10,5,105,0.92,Advance,Excellent,Linked List,5
+S0252,Stacks,3,8.6,10,3,108,0.86,Advance,Excellent,Queues,4
+S0253,Searching,7,3.4,10,5,44,0.34,Repeat,Poor - Not Good,Searching,7
+S0254,Arrays,1,2.8,10,3,117,0.28,Repeat,Poor - Not Good,Arrays,1
+S0255,Graphs,10,5.8,10,4,120,0.58,Repeat,Good - Need Improvement,Graphs,10
+S0256,Stacks,3,4.5,10,4,54,0.45,Repeat,Poor - Not Good,Stacks,3
+S0257,Recursion,6,5.5,10,5,58,0.55,Repeat,Good - Need Improvement,Recursion,6
+S0258,Sorting,8,9.3,10,2,99,0.93,Advance,Excellent,Trees,9
+S0259,Queues,4,5.7,10,2,119,0.57,Repeat,Good - Need Improvement,Queues,4
+S0260,Searching,7,0.4,10,4,100,0.04,Repeat,Poor - Not Good,Searching,7
+S0261,Searching,7,3.9,10,2,73,0.39,Repeat,Poor - Not Good,Searching,7
+S0262,Arrays,1,1.3,10,5,52,0.13,Repeat,Poor - Not Good,Arrays,1
+S0263,Strings,2,8.7,10,4,22,0.87,Advance,Excellent,Stacks,3
+S0264,Trees,9,9.1,10,1,102,0.91,Advance,Excellent,Graphs,10
+S0265,Stacks,3,4.1,10,2,19,0.41,Repeat,Poor - Not Good,Stacks,3
+S0266,Sorting,8,7.8,10,3,53,0.78,Repeat,Good - Need Improvement,Sorting,8
+S0267,Graphs,10,6.9,10,1,119,0.69,Repeat,Good - Need Improvement,Graphs,10
+S0268,Recursion,6,8.5,10,5,58,0.85,Advance,Excellent,Searching,7
+S0269,Recursion,6,6.3,10,4,79,0.63,Repeat,Good - Need Improvement,Recursion,6
+S0270,Arrays,1,6.2,10,2,90,0.62,Repeat,Good - Need Improvement,Arrays,1
+S0271,Linked List,5,10.0,10,1,65,1.0,Advance,Excellent,Recursion,6
+S0272,Strings,2,7.6,10,1,66,0.76,Repeat,Good - Need Improvement,Strings,2
+S0273,Stacks,3,6.9,10,1,15,0.69,Repeat,Good - Need Improvement,Stacks,3
+S0274,Recursion,6,8.0,10,3,55,0.8,Advance,Excellent,Searching,7
+S0275,Recursion,6,4.3,10,2,77,0.43,Repeat,Poor - Not Good,Recursion,6
+S0276,Searching,7,5.7,10,2,31,0.57,Repeat,Good - Need Improvement,Searching,7
+S0277,Stacks,3,0.8,10,4,89,0.08,Repeat,Poor - Not Good,Stacks,3
+S0278,Queues,4,5.0,10,5,28,0.5,Repeat,Good - Need Improvement,Queues,4
+S0279,Queues,4,4.6,10,3,68,0.46,Repeat,Poor - Not Good,Queues,4
+S0280,Linked List,5,6.7,10,4,46,0.67,Repeat,Good - Need Improvement,Linked List,5
+S0281,Trees,9,1.6,10,4,54,0.16,Repeat,Poor - Not Good,Trees,9
+S0282,Graphs,10,3.0,10,4,98,0.3,Repeat,Poor - Not Good,Graphs,10
+S0283,Linked List,5,4.6,10,3,35,0.46,Repeat,Poor - Not Good,Linked List,5
+S0284,Searching,7,8.5,10,1,40,0.85,Advance,Excellent,Sorting,8
+S0285,Searching,7,5.7,10,5,47,0.57,Repeat,Good - Need Improvement,Searching,7
+S0286,Linked List,5,0.2,10,4,45,0.02,Repeat,Poor - Not Good,Linked List,5
+S0287,Arrays,1,5.7,10,1,87,0.57,Repeat,Good - Need Improvement,Arrays,1
+S0288,Sorting,8,8.3,10,3,109,0.83,Advance,Excellent,Trees,9
+S0289,Queues,4,6.1,10,3,38,0.61,Repeat,Good - Need Improvement,Queues,4
+S0290,Queues,4,6.2,10,2,90,0.62,Repeat,Good - Need Improvement,Queues,4
+S0291,Strings,2,9.0,10,1,49,0.9,Advance,Excellent,Stacks,3
+S0292,Sorting,8,0.3,10,3,103,0.03,Repeat,Poor - Not Good,Sorting,8
+S0293,Stacks,3,0.9,10,3,51,0.09,Repeat,Poor - Not Good,Stacks,3
+S0294,Searching,7,1.8,10,2,110,0.18,Repeat,Poor - Not Good,Searching,7
+S0295,Trees,9,8.8,10,3,77,0.88,Advance,Excellent,Graphs,10
+S0296,Trees,9,9.1,10,2,42,0.91,Advance,Excellent,Graphs,10
+S0297,Sorting,8,9.7,10,3,105,0.97,Advance,Excellent,Trees,9
+S0298,Recursion,6,8.0,10,4,19,0.8,Advance,Excellent,Searching,7
+S0299,Stacks,3,7.5,10,2,120,0.75,Repeat,Good - Need Improvement,Stacks,3
+S0300,Searching,7,9.7,10,5,56,0.97,Advance,Excellent,Sorting,8
+S0301,Strings,2,7.9,10,1,43,0.79,Repeat,Good - Need Improvement,Strings,2
+S0302,Trees,9,1.2,10,3,96,0.12,Repeat,Poor - Not Good,Trees,9
+S0303,Linked List,5,5.8,10,3,23,0.58,Repeat,Good - Need Improvement,Linked List,5
+S0304,Queues,4,4.7,10,5,81,0.47,Repeat,Poor - Not Good,Queues,4
+S0305,Recursion,6,9.2,10,2,92,0.92,Advance,Excellent,Searching,7
+S0306,Strings,2,6.4,10,4,99,0.64,Repeat,Good - Need Improvement,Strings,2
+S0307,Linked List,5,6.5,10,1,27,0.65,Repeat,Good - Need Improvement,Linked List,5
+S0308,Arrays,1,9.5,10,3,73,0.95,Advance,Excellent,Strings,2
+S0309,Strings,2,1.0,10,5,27,0.1,Repeat,Poor - Not Good,Strings,2
+S0310,Searching,7,4.5,10,5,63,0.45,Repeat,Poor - Not Good,Searching,7
+S0311,Graphs,10,7.4,10,2,63,0.74,Repeat,Good - Need Improvement,Graphs,10
+S0312,Strings,2,8.3,10,5,62,0.83,Advance,Excellent,Stacks,3
+S0313,Linked List,5,0.3,10,3,37,0.03,Repeat,Poor - Not Good,Linked List,5
+S0314,Sorting,8,4.4,10,2,119,0.44,Repeat,Poor - Not Good,Sorting,8
+S0315,Recursion,6,1.0,10,3,79,0.1,Repeat,Poor - Not Good,Recursion,6
+S0316,Recursion,6,0.6,10,3,34,0.06,Repeat,Poor - Not Good,Recursion,6
+S0317,Strings,2,9.5,10,4,21,0.95,Advance,Excellent,Stacks,3
+S0318,Queues,4,6.4,10,5,12,0.64,Repeat,Good - Need Improvement,Queues,4
+S0319,Arrays,1,7.9,10,2,26,0.79,Repeat,Good - Need Improvement,Arrays,1
+S0320,Graphs,10,2.1,10,5,36,0.21,Repeat,Poor - Not Good,Graphs,10
+S0321,Graphs,10,2.2,10,2,52,0.22,Repeat,Poor - Not Good,Graphs,10
+S0322,Stacks,3,7.9,10,5,10,0.79,Repeat,Good - Need Improvement,Stacks,3
+S0323,Linked List,5,8.6,10,2,26,0.86,Advance,Excellent,Recursion,6
+S0324,Trees,9,2.5,10,2,24,0.25,Repeat,Poor - Not Good,Trees,9
+S0325,Arrays,1,1.3,10,3,111,0.13,Repeat,Poor - Not Good,Arrays,1
+S0326,Queues,4,5.9,10,1,32,0.59,Repeat,Good - Need Improvement,Queues,4
+S0327,Linked List,5,0.5,10,4,77,0.05,Repeat,Poor - Not Good,Linked List,5
+S0328,Strings,2,7.5,10,4,67,0.75,Repeat,Good - Need Improvement,Strings,2
+S0329,Recursion,6,5.1,10,1,67,0.51,Repeat,Good - Need Improvement,Recursion,6
+S0330,Trees,9,2.2,10,5,15,0.22,Repeat,Poor - Not Good,Trees,9
+S0331,Trees,9,3.0,10,1,17,0.3,Repeat,Poor - Not Good,Trees,9
+S0332,Sorting,8,8.5,10,4,97,0.85,Advance,Excellent,Trees,9
+S0333,Strings,2,4.9,10,4,19,0.49,Repeat,Poor - Not Good,Strings,2
+S0334,Strings,2,3.2,10,2,18,0.32,Repeat,Poor - Not Good,Strings,2
+S0335,Stacks,3,2.8,10,5,80,0.28,Repeat,Poor - Not Good,Stacks,3
+S0336,Recursion,6,3.8,10,5,77,0.38,Repeat,Poor - Not Good,Recursion,6
+S0337,Linked List,5,4.5,10,5,65,0.45,Repeat,Poor - Not Good,Linked List,5
+S0338,Strings,2,7.9,10,1,119,0.79,Repeat,Good - Need Improvement,Strings,2
+S0339,Trees,9,7.2,10,2,65,0.72,Repeat,Good - Need Improvement,Trees,9
+S0340,Sorting,8,8.9,10,4,53,0.89,Advance,Excellent,Trees,9
+S0341,Sorting,8,4.0,10,1,50,0.4,Repeat,Poor - Not Good,Sorting,8
+S0342,Searching,7,3.1,10,3,57,0.31,Repeat,Poor - Not Good,Searching,7
+S0343,Stacks,3,6.9,10,4,18,0.69,Repeat,Good - Need Improvement,Stacks,3
+S0344,Strings,2,8.3,10,1,65,0.83,Advance,Excellent,Stacks,3
+S0345,Strings,2,7.4,10,3,113,0.74,Repeat,Good - Need Improvement,Strings,2
+S0346,Stacks,3,5.6,10,5,81,0.56,Repeat,Good - Need Improvement,Stacks,3
+S0347,Trees,9,3.3,10,1,62,0.33,Repeat,Poor - Not Good,Trees,9
+S0348,Recursion,6,8.7,10,4,102,0.87,Advance,Excellent,Searching,7
+S0349,Arrays,1,9.7,10,5,49,0.97,Advance,Excellent,Strings,2
+S0350,Recursion,6,1.0,10,5,37,0.1,Repeat,Poor - Not Good,Recursion,6
+S0351,Stacks,3,6.6,10,2,118,0.66,Repeat,Good - Need Improvement,Stacks,3
+S0352,Strings,2,3.5,10,5,57,0.35,Repeat,Poor - Not Good,Strings,2
+S0353,Strings,2,7.6,10,5,38,0.76,Repeat,Good - Need Improvement,Strings,2
+S0354,Searching,7,8.5,10,5,88,0.85,Advance,Excellent,Sorting,8
+S0355,Trees,9,0.3,10,3,13,0.03,Repeat,Poor - Not Good,Trees,9
+S0356,Stacks,3,2.7,10,3,53,0.27,Repeat,Poor - Not Good,Stacks,3
+S0357,Recursion,6,0.1,10,2,82,0.01,Repeat,Poor - Not Good,Recursion,6
+S0358,Searching,7,0.7,10,1,21,0.07,Repeat,Poor - Not Good,Searching,7
+S0359,Trees,9,2.2,10,4,68,0.22,Repeat,Poor - Not Good,Trees,9
+S0360,Recursion,6,1.6,10,3,102,0.16,Repeat,Poor - Not Good,Recursion,6
+S0361,Recursion,6,7.8,10,5,86,0.78,Repeat,Good - Need Improvement,Recursion,6
+S0362,Strings,2,8.8,10,2,30,0.88,Advance,Excellent,Stacks,3
+S0363,Graphs,10,0.5,10,1,44,0.05,Repeat,Poor - Not Good,Graphs,10
+S0364,Sorting,8,6.6,10,4,87,0.66,Repeat,Good - Need Improvement,Sorting,8
+S0365,Sorting,8,4.1,10,2,106,0.41,Repeat,Poor - Not Good,Sorting,8
+S0366,Trees,9,1.1,10,4,24,0.11,Repeat,Poor - Not Good,Trees,9
+S0367,Linked List,5,6.8,10,5,72,0.68,Repeat,Good - Need Improvement,Linked List,5
+S0368,Trees,9,6.7,10,1,38,0.67,Repeat,Good - Need Improvement,Trees,9
+S0369,Searching,7,9.8,10,1,10,0.98,Advance,Excellent,Sorting,8
+S0370,Queues,4,3.0,10,2,108,0.3,Repeat,Poor - Not Good,Queues,4
+S0371,Stacks,3,7.6,10,3,51,0.76,Repeat,Good - Need Improvement,Stacks,3
+S0372,Strings,2,0.1,10,4,32,0.01,Repeat,Poor - Not Good,Strings,2
+S0373,Stacks,3,3.8,10,2,74,0.38,Repeat,Poor - Not Good,Stacks,3
+S0374,Trees,9,8.3,10,3,19,0.83,Advance,Excellent,Graphs,10
+S0375,Searching,7,8.6,10,1,65,0.86,Advance,Excellent,Sorting,8
+S0376,Arrays,1,4.6,10,1,120,0.46,Repeat,Poor - Not Good,Arrays,1
+S0377,Recursion,6,5.8,10,5,61,0.58,Repeat,Good - Need Improvement,Recursion,6
+S0378,Searching,7,2.9,10,4,12,0.29,Repeat,Poor - Not Good,Searching,7
+S0379,Recursion,6,1.7,10,5,68,0.17,Repeat,Poor - Not Good,Recursion,6
+S0380,Recursion,6,0.9,10,1,41,0.09,Repeat,Poor - Not Good,Recursion,6
+S0381,Searching,7,5.9,10,5,20,0.59,Repeat,Good - Need Improvement,Searching,7
+S0382,Searching,7,8.7,10,3,38,0.87,Advance,Excellent,Sorting,8
+S0383,Recursion,6,7.8,10,1,75,0.78,Repeat,Good - Need Improvement,Recursion,6
+S0384,Strings,2,5.3,10,2,109,0.53,Repeat,Good - Need Improvement,Strings,2
+S0385,Recursion,6,3.5,10,2,40,0.35,Repeat,Poor - Not Good,Recursion,6
+S0386,Strings,2,1.5,10,2,32,0.15,Repeat,Poor - Not Good,Strings,2
+S0387,Graphs,10,1.5,10,1,32,0.15,Repeat,Poor - Not Good,Graphs,10
+S0388,Sorting,8,4.6,10,5,107,0.46,Repeat,Poor - Not Good,Sorting,8
+S0389,Graphs,10,4.5,10,5,92,0.45,Repeat,Poor - Not Good,Graphs,10
+S0390,Graphs,10,3.2,10,3,29,0.32,Repeat,Poor - Not Good,Graphs,10
+S0391,Sorting,8,0.7,10,4,90,0.07,Repeat,Poor - Not Good,Sorting,8
+S0392,Linked List,5,8.0,10,5,17,0.8,Advance,Excellent,Recursion,6
+S0393,Recursion,6,5.1,10,3,69,0.51,Repeat,Good - Need Improvement,Recursion,6
+S0394,Sorting,8,0.4,10,3,116,0.04,Repeat,Poor - Not Good,Sorting,8
+S0395,Linked List,5,0.8,10,1,88,0.08,Repeat,Poor - Not Good,Linked List,5
+S0396,Graphs,10,5.1,10,4,84,0.51,Repeat,Good - Need Improvement,Graphs,10
+S0397,Trees,9,9.5,10,1,67,0.95,Advance,Excellent,Graphs,10
+S0398,Graphs,10,6.5,10,3,87,0.65,Repeat,Good - Need Improvement,Graphs,10
+S0399,Sorting,8,5.0,10,1,67,0.5,Repeat,Good - Need Improvement,Sorting,8
+S0400,Strings,2,8.1,10,3,101,0.81,Advance,Excellent,Stacks,3
+S0401,Strings,2,5.0,10,2,15,0.5,Repeat,Good - Need Improvement,Strings,2
+S0402,Queues,4,7.1,10,4,77,0.71,Repeat,Good - Need Improvement,Queues,4
+S0403,Trees,9,6.1,10,3,57,0.61,Repeat,Good - Need Improvement,Trees,9
+S0404,Linked List,5,3.9,10,3,96,0.39,Repeat,Poor - Not Good,Linked List,5
+S0405,Graphs,10,0.5,10,3,18,0.05,Repeat,Poor - Not Good,Graphs,10
+S0406,Recursion,6,0.9,10,4,46,0.09,Repeat,Poor - Not Good,Recursion,6
+S0407,Linked List,5,7.2,10,5,29,0.72,Repeat,Good - Need Improvement,Linked List,5
+S0408,Recursion,6,0.8,10,2,54,0.08,Repeat,Poor - Not Good,Recursion,6
+S0409,Linked List,5,9.7,10,4,26,0.97,Advance,Excellent,Recursion,6
+S0410,Graphs,10,7.1,10,1,49,0.71,Repeat,Good - Need Improvement,Graphs,10
+S0411,Trees,9,3.8,10,3,114,0.38,Repeat,Poor - Not Good,Trees,9
+S0412,Stacks,3,6.7,10,5,21,0.67,Repeat,Good - Need Improvement,Stacks,3
+S0413,Searching,7,5.1,10,1,56,0.51,Repeat,Good - Need Improvement,Searching,7
+S0414,Linked List,5,1.8,10,2,53,0.18,Repeat,Poor - Not Good,Linked List,5
+S0415,Sorting,8,1.9,10,2,29,0.19,Repeat,Poor - Not Good,Sorting,8
+S0416,Strings,2,3.0,10,1,74,0.3,Repeat,Poor - Not Good,Strings,2
+S0417,Trees,9,8.4,10,5,14,0.84,Advance,Excellent,Graphs,10
+S0418,Recursion,6,8.8,10,5,26,0.88,Advance,Excellent,Searching,7
+S0419,Graphs,10,3.8,10,2,33,0.38,Repeat,Poor - Not Good,Graphs,10
+S0420,Graphs,10,8.1,10,2,102,0.81,Advance,Excellent,Graphs,10
+S0421,Sorting,8,0.4,10,3,96,0.04,Repeat,Poor - Not Good,Sorting,8
+S0422,Queues,4,9.7,10,5,46,0.97,Advance,Excellent,Linked List,5
+S0423,Sorting,8,2.3,10,2,49,0.23,Repeat,Poor - Not Good,Sorting,8
+S0424,Sorting,8,9.0,10,2,57,0.9,Advance,Excellent,Trees,9
+S0425,Graphs,10,9.8,10,4,108,0.98,Advance,Excellent,Graphs,10
+S0426,Linked List,5,7.8,10,5,77,0.78,Repeat,Good - Need Improvement,Linked List,5
+S0427,Searching,7,9.7,10,2,112,0.97,Advance,Excellent,Sorting,8
+S0428,Graphs,10,1.4,10,3,16,0.14,Repeat,Poor - Not Good,Graphs,10
+S0429,Sorting,8,8.7,10,5,23,0.87,Advance,Excellent,Trees,9
+S0430,Trees,9,8.5,10,3,20,0.85,Advance,Excellent,Graphs,10
+S0431,Stacks,3,2.7,10,5,28,0.27,Repeat,Poor - Not Good,Stacks,3
+S0432,Searching,7,0.9,10,2,114,0.09,Repeat,Poor - Not Good,Searching,7
+S0433,Sorting,8,8.8,10,1,63,0.88,Advance,Excellent,Trees,9
+S0434,Arrays,1,4.0,10,3,40,0.4,Repeat,Poor - Not Good,Arrays,1
+S0435,Searching,7,9.9,10,3,38,0.99,Advance,Excellent,Sorting,8
+S0436,Arrays,1,3.2,10,1,117,0.32,Repeat,Poor - Not Good,Arrays,1
+S0437,Recursion,6,7.9,10,2,14,0.79,Repeat,Good - Need Improvement,Recursion,6
+S0438,Linked List,5,9.2,10,4,99,0.92,Advance,Excellent,Recursion,6
+S0439,Stacks,3,7.6,10,4,67,0.76,Repeat,Good - Need Improvement,Stacks,3
+S0440,Graphs,10,0.1,10,1,12,0.01,Repeat,Poor - Not Good,Graphs,10
+S0441,Linked List,5,2.2,10,2,80,0.22,Repeat,Poor - Not Good,Linked List,5
+S0442,Graphs,10,5.3,10,1,109,0.53,Repeat,Good - Need Improvement,Graphs,10
+S0443,Linked List,5,2.4,10,1,16,0.24,Repeat,Poor - Not Good,Linked List,5
+S0444,Queues,4,4.2,10,5,68,0.42,Repeat,Poor - Not Good,Queues,4
+S0445,Strings,2,1.1,10,4,86,0.11,Repeat,Poor - Not Good,Strings,2
+S0446,Trees,9,0.2,10,5,83,0.02,Repeat,Poor - Not Good,Trees,9
+S0447,Queues,4,7.2,10,3,64,0.72,Repeat,Good - Need Improvement,Queues,4
+S0448,Arrays,1,6.1,10,2,83,0.61,Repeat,Good - Need Improvement,Arrays,1
+S0449,Searching,7,1.9,10,1,77,0.19,Repeat,Poor - Not Good,Searching,7
+S0450,Recursion,6,0.7,10,5,79,0.07,Repeat,Poor - Not Good,Recursion,6
+S0451,Trees,9,7.9,10,5,80,0.79,Repeat,Good - Need Improvement,Trees,9
+S0452,Arrays,1,3.9,10,4,15,0.39,Repeat,Poor - Not Good,Arrays,1
+S0453,Searching,7,9.8,10,3,105,0.98,Advance,Excellent,Sorting,8
+S0454,Arrays,1,3.6,10,1,54,0.36,Repeat,Poor - Not Good,Arrays,1
+S0455,Queues,4,7.3,10,1,108,0.73,Repeat,Good - Need Improvement,Queues,4
+S0456,Graphs,10,7.4,10,3,27,0.74,Repeat,Good - Need Improvement,Graphs,10
+S0457,Arrays,1,3.5,10,3,114,0.35,Repeat,Poor - Not Good,Arrays,1
+S0458,Stacks,3,8.3,10,4,99,0.83,Advance,Excellent,Queues,4
+S0459,Sorting,8,6.3,10,2,18,0.63,Repeat,Good - Need Improvement,Sorting,8
+S0460,Sorting,8,0.4,10,2,15,0.04,Repeat,Poor - Not Good,Sorting,8
+S0461,Queues,4,8.9,10,3,49,0.89,Advance,Excellent,Linked List,5
+S0462,Trees,9,4.0,10,5,70,0.4,Repeat,Poor - Not Good,Trees,9
+S0463,Linked List,5,0.4,10,2,46,0.04,Repeat,Poor - Not Good,Linked List,5
+S0464,Recursion,6,8.6,10,1,120,0.86,Advance,Excellent,Searching,7
+S0465,Recursion,6,2.7,10,3,65,0.27,Repeat,Poor - Not Good,Recursion,6
+S0466,Searching,7,7.4,10,4,53,0.74,Repeat,Good - Need Improvement,Searching,7
+S0467,Stacks,3,5.0,10,4,57,0.5,Repeat,Good - Need Improvement,Stacks,3
+S0468,Trees,9,2.7,10,1,103,0.27,Repeat,Poor - Not Good,Trees,9
+S0469,Searching,7,0.8,10,5,115,0.08,Repeat,Poor - Not Good,Searching,7
+S0470,Stacks,3,5.5,10,3,23,0.55,Repeat,Good - Need Improvement,Stacks,3
+S0471,Strings,2,3.3,10,3,49,0.33,Repeat,Poor - Not Good,Strings,2
+S0472,Sorting,8,6.0,10,4,31,0.6,Repeat,Good - Need Improvement,Sorting,8
+S0473,Sorting,8,3.5,10,1,103,0.35,Repeat,Poor - Not Good,Sorting,8
+S0474,Recursion,6,6.1,10,4,45,0.61,Repeat,Good - Need Improvement,Recursion,6
+S0475,Arrays,1,0.8,10,4,56,0.08,Repeat,Poor - Not Good,Arrays,1
+S0476,Trees,9,8.0,10,2,13,0.8,Advance,Excellent,Graphs,10
+S0477,Stacks,3,8.5,10,4,14,0.85,Advance,Excellent,Queues,4
+S0478,Stacks,3,0.7,10,3,56,0.07,Repeat,Poor - Not Good,Stacks,3
+S0479,Searching,7,9.5,10,1,87,0.95,Advance,Excellent,Sorting,8
+S0480,Stacks,3,6.8,10,3,57,0.68,Repeat,Good - Need Improvement,Stacks,3
+S0481,Sorting,8,7.6,10,5,27,0.76,Repeat,Good - Need Improvement,Sorting,8
+S0482,Trees,9,3.7,10,3,93,0.37,Repeat,Poor - Not Good,Trees,9
+S0483,Linked List,5,2.5,10,1,13,0.25,Repeat,Poor - Not Good,Linked List,5
+S0484,Stacks,3,5.0,10,4,81,0.5,Repeat,Good - Need Improvement,Stacks,3
+S0485,Strings,2,2.6,10,3,100,0.26,Repeat,Poor - Not Good,Strings,2
+S0486,Sorting,8,2.1,10,5,46,0.21,Repeat,Poor - Not Good,Sorting,8
+S0487,Sorting,8,2.0,10,2,119,0.2,Repeat,Poor - Not Good,Sorting,8
+S0488,Strings,2,4.5,10,4,21,0.45,Repeat,Poor - Not Good,Strings,2
+S0489,Recursion,6,6.7,10,1,80,0.67,Repeat,Good - Need Improvement,Recursion,6
+S0490,Trees,9,2.9,10,3,118,0.29,Repeat,Poor - Not Good,Trees,9
+S0491,Stacks,3,7.1,10,2,111,0.71,Repeat,Good - Need Improvement,Stacks,3
+S0492,Recursion,6,5.1,10,1,35,0.51,Repeat,Good - Need Improvement,Recursion,6
+S0493,Stacks,3,2.4,10,4,13,0.24,Repeat,Poor - Not Good,Stacks,3
+S0494,Recursion,6,5.5,10,3,69,0.55,Repeat,Good - Need Improvement,Recursion,6
+S0495,Trees,9,1.3,10,1,18,0.13,Repeat,Poor - Not Good,Trees,9
+S0496,Linked List,5,4.0,10,4,77,0.4,Repeat,Poor - Not Good,Linked List,5
+S0497,Searching,7,7.7,10,5,19,0.77,Repeat,Good - Need Improvement,Searching,7
+S0498,Stacks,3,9.7,10,1,67,0.97,Advance,Excellent,Queues,4
+S0499,Sorting,8,6.8,10,3,26,0.68,Repeat,Good - Need Improvement,Sorting,8
+S0500,Trees,9,6.4,10,2,108,0.64,Repeat,Good - Need Improvement,Trees,9
+S0501,Stacks,3,4.3,10,1,116,0.43,Repeat,Poor - Not Good,Stacks,3
+S0502,Strings,2,5.2,10,3,31,0.52,Repeat,Good - Need Improvement,Strings,2
+S0503,Stacks,3,3.2,10,2,54,0.32,Repeat,Poor - Not Good,Stacks,3
+S0504,Trees,9,8.9,10,1,42,0.89,Advance,Excellent,Graphs,10
+S0505,Queues,4,6.4,10,5,45,0.64,Repeat,Good - Need Improvement,Queues,4
+S0506,Stacks,3,6.3,10,5,78,0.63,Repeat,Good - Need Improvement,Stacks,3
+S0507,Strings,2,5.0,10,2,85,0.5,Repeat,Good - Need Improvement,Strings,2
+S0508,Graphs,10,1.5,10,5,102,0.15,Repeat,Poor - Not Good,Graphs,10
+S0509,Graphs,10,3.4,10,5,15,0.34,Repeat,Poor - Not Good,Graphs,10
+S0510,Arrays,1,0.8,10,5,43,0.08,Repeat,Poor - Not Good,Arrays,1
+S0511,Queues,4,7.7,10,4,89,0.77,Repeat,Good - Need Improvement,Queues,4
+S0512,Arrays,1,5.0,10,5,47,0.5,Repeat,Good - Need Improvement,Arrays,1
+S0513,Linked List,5,4.8,10,4,48,0.48,Repeat,Poor - Not Good,Linked List,5
+S0514,Sorting,8,0.7,10,1,30,0.07,Repeat,Poor - Not Good,Sorting,8
+S0515,Sorting,8,4.2,10,4,36,0.42,Repeat,Poor - Not Good,Sorting,8
+S0516,Recursion,6,6.1,10,3,120,0.61,Repeat,Good - Need Improvement,Recursion,6
+S0517,Recursion,6,7.3,10,3,61,0.73,Repeat,Good - Need Improvement,Recursion,6
+S0518,Stacks,3,7.6,10,5,81,0.76,Repeat,Good - Need Improvement,Stacks,3
+S0519,Strings,2,3.2,10,4,25,0.32,Repeat,Poor - Not Good,Strings,2
+S0520,Linked List,5,4.5,10,2,22,0.45,Repeat,Poor - Not Good,Linked List,5
+S0521,Arrays,1,2.9,10,4,120,0.29,Repeat,Poor - Not Good,Arrays,1
+S0522,Graphs,10,4.2,10,2,114,0.42,Repeat,Poor - Not Good,Graphs,10
+S0523,Recursion,6,9.3,10,3,34,0.93,Advance,Excellent,Searching,7
+S0524,Stacks,3,5.0,10,5,69,0.5,Repeat,Good - Need Improvement,Stacks,3
+S0525,Sorting,8,8.8,10,4,12,0.88,Advance,Excellent,Trees,9
+S0526,Strings,2,9.5,10,5,68,0.95,Advance,Excellent,Stacks,3
+S0527,Queues,4,2.2,10,3,16,0.22,Repeat,Poor - Not Good,Queues,4
+S0528,Arrays,1,2.8,10,5,117,0.28,Repeat,Poor - Not Good,Arrays,1
+S0529,Sorting,8,2.9,10,1,118,0.29,Repeat,Poor - Not Good,Sorting,8
+S0530,Strings,2,4.3,10,3,103,0.43,Repeat,Poor - Not Good,Strings,2
+S0531,Recursion,6,7.6,10,3,15,0.76,Repeat,Good - Need Improvement,Recursion,6
+S0532,Searching,7,0.5,10,5,34,0.05,Repeat,Poor - Not Good,Searching,7
+S0533,Recursion,6,5.5,10,1,59,0.55,Repeat,Good - Need Improvement,Recursion,6
+S0534,Trees,9,4.5,10,5,45,0.45,Repeat,Poor - Not Good,Trees,9
+S0535,Graphs,10,6.8,10,1,26,0.68,Repeat,Good - Need Improvement,Graphs,10
+S0536,Strings,2,3.9,10,3,81,0.39,Repeat,Poor - Not Good,Strings,2
+S0537,Recursion,6,7.5,10,2,87,0.75,Repeat,Good - Need Improvement,Recursion,6
+S0538,Trees,9,4.0,10,1,15,0.4,Repeat,Poor - Not Good,Trees,9
+S0539,Arrays,1,1.4,10,3,112,0.14,Repeat,Poor - Not Good,Arrays,1
+S0540,Sorting,8,5.2,10,2,87,0.52,Repeat,Good - Need Improvement,Sorting,8
+S0541,Trees,9,1.4,10,5,50,0.14,Repeat,Poor - Not Good,Trees,9
+S0542,Stacks,3,3.9,10,5,104,0.39,Repeat,Poor - Not Good,Stacks,3
+S0543,Linked List,5,5.9,10,5,116,0.59,Repeat,Good - Need Improvement,Linked List,5
+S0544,Trees,9,5.3,10,5,48,0.53,Repeat,Good - Need Improvement,Trees,9
+S0545,Sorting,8,8.2,10,3,52,0.82,Advance,Excellent,Trees,9
+S0546,Strings,2,9.8,10,5,49,0.98,Advance,Excellent,Stacks,3
+S0547,Arrays,1,6.0,10,3,93,0.6,Repeat,Good - Need Improvement,Arrays,1
+S0548,Graphs,10,5.8,10,1,84,0.58,Repeat,Good - Need Improvement,Graphs,10
+S0549,Sorting,8,1.7,10,5,109,0.17,Repeat,Poor - Not Good,Sorting,8
+S0550,Searching,7,1.5,10,2,14,0.15,Repeat,Poor - Not Good,Searching,7
+S0551,Graphs,10,9.5,10,1,34,0.95,Advance,Excellent,Graphs,10
+S0552,Arrays,1,4.4,10,4,29,0.44,Repeat,Poor - Not Good,Arrays,1
+S0553,Searching,7,6.9,10,4,74,0.69,Repeat,Good - Need Improvement,Searching,7
+S0554,Graphs,10,9.2,10,1,100,0.92,Advance,Excellent,Graphs,10
+S0555,Stacks,3,5.2,10,5,51,0.52,Repeat,Good - Need Improvement,Stacks,3
+S0556,Sorting,8,5.3,10,3,32,0.53,Repeat,Good - Need Improvement,Sorting,8
+S0557,Sorting,8,9.1,10,3,79,0.91,Advance,Excellent,Trees,9
+S0558,Recursion,6,6.8,10,3,88,0.68,Repeat,Good - Need Improvement,Recursion,6
+S0559,Sorting,8,1.9,10,2,45,0.19,Repeat,Poor - Not Good,Sorting,8
+S0560,Trees,9,3.0,10,3,108,0.3,Repeat,Poor - Not Good,Trees,9
+S0561,Linked List,5,7.0,10,4,50,0.7,Repeat,Good - Need Improvement,Linked List,5
+S0562,Sorting,8,3.5,10,3,46,0.35,Repeat,Poor - Not Good,Sorting,8
+S0563,Strings,2,5.7,10,5,58,0.57,Repeat,Good - Need Improvement,Strings,2
+S0564,Searching,7,8.2,10,2,47,0.82,Advance,Excellent,Sorting,8
+S0565,Arrays,1,2.9,10,1,54,0.29,Repeat,Poor - Not Good,Arrays,1
+S0566,Sorting,8,6.6,10,4,37,0.66,Repeat,Good - Need Improvement,Sorting,8
+S0567,Queues,4,8.3,10,3,81,0.83,Advance,Excellent,Linked List,5
+S0568,Linked List,5,1.4,10,5,104,0.14,Repeat,Poor - Not Good,Linked List,5
+S0569,Graphs,10,2.4,10,1,95,0.24,Repeat,Poor - Not Good,Graphs,10
+S0570,Trees,9,2.3,10,2,16,0.23,Repeat,Poor - Not Good,Trees,9
+S0571,Strings,2,4.1,10,4,22,0.41,Repeat,Poor - Not Good,Strings,2
+S0572,Stacks,3,0.1,10,5,30,0.01,Repeat,Poor - Not Good,Stacks,3
+S0573,Searching,7,6.5,10,4,71,0.65,Repeat,Good - Need Improvement,Searching,7
+S0574,Queues,4,7.6,10,3,51,0.76,Repeat,Good - Need Improvement,Queues,4
+S0575,Linked List,5,6.5,10,1,93,0.65,Repeat,Good - Need Improvement,Linked List,5
+S0576,Graphs,10,2.3,10,1,32,0.23,Repeat,Poor - Not Good,Graphs,10
+S0577,Searching,7,8.8,10,2,14,0.88,Advance,Excellent,Sorting,8
+S0578,Searching,7,7.9,10,2,105,0.79,Repeat,Good - Need Improvement,Searching,7
+S0579,Linked List,5,8.8,10,1,48,0.88,Advance,Excellent,Recursion,6
+S0580,Graphs,10,6.0,10,3,46,0.6,Repeat,Good - Need Improvement,Graphs,10
+S0581,Sorting,8,9.9,10,5,77,0.99,Advance,Excellent,Trees,9
+S0582,Sorting,8,8.9,10,2,118,0.89,Advance,Excellent,Trees,9
+S0583,Trees,9,4.7,10,2,113,0.47,Repeat,Poor - Not Good,Trees,9
+S0584,Strings,2,3.3,10,4,92,0.33,Repeat,Poor - Not Good,Strings,2
+S0585,Linked List,5,7.2,10,1,104,0.72,Repeat,Good - Need Improvement,Linked List,5
+S0586,Recursion,6,7.9,10,5,96,0.79,Repeat,Good - Need Improvement,Recursion,6
+S0587,Queues,4,1.8,10,4,115,0.18,Repeat,Poor - Not Good,Queues,4
+S0588,Searching,7,5.2,10,1,61,0.52,Repeat,Good - Need Improvement,Searching,7
+S0589,Strings,2,1.8,10,2,71,0.18,Repeat,Poor - Not Good,Strings,2
+S0590,Recursion,6,9.4,10,1,43,0.94,Advance,Excellent,Searching,7
+S0591,Searching,7,2.4,10,3,52,0.24,Repeat,Poor - Not Good,Searching,7
+S0592,Linked List,5,5.8,10,5,11,0.58,Repeat,Good - Need Improvement,Linked List,5
+S0593,Linked List,5,6.5,10,2,17,0.65,Repeat,Good - Need Improvement,Linked List,5
+S0594,Strings,2,4.7,10,2,61,0.47,Repeat,Poor - Not Good,Strings,2
+S0595,Trees,9,9.2,10,3,98,0.92,Advance,Excellent,Graphs,10
+S0596,Strings,2,6.4,10,3,57,0.64,Repeat,Good - Need Improvement,Strings,2
+S0597,Graphs,10,2.2,10,2,71,0.22,Repeat,Poor - Not Good,Graphs,10
+S0598,Stacks,3,4.5,10,5,57,0.45,Repeat,Poor - Not Good,Stacks,3
+S0599,Searching,7,7.0,10,4,106,0.7,Repeat,Good - Need Improvement,Searching,7
+S0600,Trees,9,8.0,10,2,107,0.8,Advance,Excellent,Graphs,10
+S0601,Queues,4,6.8,10,5,110,0.68,Repeat,Good - Need Improvement,Queues,4
+S0602,Strings,2,5.3,10,5,100,0.53,Repeat,Good - Need Improvement,Strings,2
+S0603,Recursion,6,0.8,10,5,24,0.08,Repeat,Poor - Not Good,Recursion,6
+S0604,Arrays,1,8.3,10,5,35,0.83,Advance,Excellent,Strings,2
+S0605,Graphs,10,5.4,10,2,51,0.54,Repeat,Good - Need Improvement,Graphs,10
+S0606,Trees,9,4.4,10,2,101,0.44,Repeat,Poor - Not Good,Trees,9
+S0607,Graphs,10,4.9,10,5,67,0.49,Repeat,Poor - Not Good,Graphs,10
+S0608,Arrays,1,4.5,10,5,63,0.45,Repeat,Poor - Not Good,Arrays,1
+S0609,Sorting,8,5.6,10,5,69,0.56,Repeat,Good - Need Improvement,Sorting,8
+S0610,Linked List,5,7.2,10,4,42,0.72,Repeat,Good - Need Improvement,Linked List,5
+S0611,Arrays,1,7.5,10,5,19,0.75,Repeat,Good - Need Improvement,Arrays,1
+S0612,Arrays,1,4.2,10,1,79,0.42,Repeat,Poor - Not Good,Arrays,1
+S0613,Arrays,1,9.3,10,1,70,0.93,Advance,Excellent,Strings,2
+S0614,Arrays,1,2.9,10,2,108,0.29,Repeat,Poor - Not Good,Arrays,1
+S0615,Stacks,3,7.7,10,4,57,0.77,Repeat,Good - Need Improvement,Stacks,3
+S0616,Searching,7,4.5,10,4,58,0.45,Repeat,Poor - Not Good,Searching,7
+S0617,Strings,2,6.8,10,5,27,0.68,Repeat,Good - Need Improvement,Strings,2
+S0618,Recursion,6,1.2,10,5,60,0.12,Repeat,Poor - Not Good,Recursion,6
+S0619,Trees,9,1.3,10,2,116,0.13,Repeat,Poor - Not Good,Trees,9
+S0620,Arrays,1,7.6,10,3,69,0.76,Repeat,Good - Need Improvement,Arrays,1
+S0621,Trees,9,4.2,10,4,115,0.42,Repeat,Poor - Not Good,Trees,9
+S0622,Queues,4,2.5,10,3,29,0.25,Repeat,Poor - Not Good,Queues,4
+S0623,Linked List,5,1.9,10,1,14,0.19,Repeat,Poor - Not Good,Linked List,5
+S0624,Searching,7,6.1,10,1,40,0.61,Repeat,Good - Need Improvement,Searching,7
+S0625,Queues,4,0.7,10,5,14,0.07,Repeat,Poor - Not Good,Queues,4
+S0626,Sorting,8,6.0,10,1,41,0.6,Repeat,Good - Need Improvement,Sorting,8
+S0627,Arrays,1,4.0,10,2,79,0.4,Repeat,Poor - Not Good,Arrays,1
+S0628,Queues,4,7.5,10,1,27,0.75,Repeat,Good - Need Improvement,Queues,4
+S0629,Trees,9,9.9,10,2,114,0.99,Advance,Excellent,Graphs,10
+S0630,Graphs,10,3.2,10,5,108,0.32,Repeat,Poor - Not Good,Graphs,10
+S0631,Recursion,6,2.4,10,2,94,0.24,Repeat,Poor - Not Good,Recursion,6
+S0632,Trees,9,2.2,10,3,45,0.22,Repeat,Poor - Not Good,Trees,9
+S0633,Arrays,1,5.6,10,5,104,0.56,Repeat,Good - Need Improvement,Arrays,1
+S0634,Stacks,3,6.3,10,4,81,0.63,Repeat,Good - Need Improvement,Stacks,3
+S0635,Sorting,8,0.5,10,3,92,0.05,Repeat,Poor - Not Good,Sorting,8
+S0636,Searching,7,7.9,10,3,99,0.79,Repeat,Good - Need Improvement,Searching,7
+S0637,Searching,7,4.1,10,3,58,0.41,Repeat,Poor - Not Good,Searching,7
+S0638,Stacks,3,7.5,10,4,40,0.75,Repeat,Good - Need Improvement,Stacks,3
+S0639,Queues,4,3.0,10,2,113,0.3,Repeat,Poor - Not Good,Queues,4
+S0640,Sorting,8,9.1,10,5,62,0.91,Advance,Excellent,Trees,9
+S0641,Searching,7,5.6,10,2,59,0.56,Repeat,Good - Need Improvement,Searching,7
+S0642,Queues,4,2.5,10,3,92,0.25,Repeat,Poor - Not Good,Queues,4
+S0643,Strings,2,9.2,10,3,21,0.92,Advance,Excellent,Stacks,3
+S0644,Trees,9,7.2,10,2,16,0.72,Repeat,Good - Need Improvement,Trees,9
+S0645,Linked List,5,3.8,10,5,87,0.38,Repeat,Poor - Not Good,Linked List,5
+S0646,Arrays,1,8.7,10,2,112,0.87,Advance,Excellent,Strings,2
+S0647,Graphs,10,7.2,10,5,37,0.72,Repeat,Good - Need Improvement,Graphs,10
+S0648,Sorting,8,2.1,10,3,48,0.21,Repeat,Poor - Not Good,Sorting,8
+S0649,Arrays,1,2.1,10,2,104,0.21,Repeat,Poor - Not Good,Arrays,1
+S0650,Strings,2,7.5,10,4,41,0.75,Repeat,Good - Need Improvement,Strings,2
+S0651,Graphs,10,7.0,10,4,40,0.7,Repeat,Good - Need Improvement,Graphs,10
+S0652,Trees,9,3.2,10,3,58,0.32,Repeat,Poor - Not Good,Trees,9
+S0653,Sorting,8,5.3,10,3,49,0.53,Repeat,Good - Need Improvement,Sorting,8
+S0654,Linked List,5,3.6,10,4,69,0.36,Repeat,Poor - Not Good,Linked List,5
+S0655,Strings,2,8.0,10,4,107,0.8,Advance,Excellent,Stacks,3
+S0656,Recursion,6,9.1,10,3,50,0.91,Advance,Excellent,Searching,7
+S0657,Searching,7,0.5,10,2,104,0.05,Repeat,Poor - Not Good,Searching,7
+S0658,Stacks,3,0.2,10,5,84,0.02,Repeat,Poor - Not Good,Stacks,3
+S0659,Graphs,10,7.2,10,3,29,0.72,Repeat,Good - Need Improvement,Graphs,10
+S0660,Queues,4,3.3,10,4,82,0.33,Repeat,Poor - Not Good,Queues,4
+S0661,Queues,4,5.0,10,3,42,0.5,Repeat,Good - Need Improvement,Queues,4
+S0662,Sorting,8,9.7,10,4,68,0.97,Advance,Excellent,Trees,9
+S0663,Stacks,3,7.3,10,3,31,0.73,Repeat,Good - Need Improvement,Stacks,3
+S0664,Stacks,3,7.2,10,4,33,0.72,Repeat,Good - Need Improvement,Stacks,3
+S0665,Trees,9,9.9,10,1,77,0.99,Advance,Excellent,Graphs,10
+S0666,Arrays,1,8.4,10,1,114,0.84,Advance,Excellent,Strings,2
+S0667,Arrays,1,7.6,10,4,27,0.76,Repeat,Good - Need Improvement,Arrays,1
+S0668,Queues,4,0.7,10,2,11,0.07,Repeat,Poor - Not Good,Queues,4
+S0669,Queues,4,5.1,10,3,17,0.51,Repeat,Good - Need Improvement,Queues,4
+S0670,Graphs,10,6.4,10,5,71,0.64,Repeat,Good - Need Improvement,Graphs,10
+S0671,Sorting,8,0.2,10,5,80,0.02,Repeat,Poor - Not Good,Sorting,8
+S0672,Searching,7,0.1,10,5,102,0.01,Repeat,Poor - Not Good,Searching,7
+S0673,Linked List,5,5.4,10,3,12,0.54,Repeat,Good - Need Improvement,Linked List,5
+S0674,Trees,9,8.1,10,4,113,0.81,Advance,Excellent,Graphs,10
+S0675,Stacks,3,1.1,10,1,77,0.11,Repeat,Poor - Not Good,Stacks,3
+S0676,Stacks,3,2.4,10,5,77,0.24,Repeat,Poor - Not Good,Stacks,3
+S0677,Linked List,5,8.2,10,3,111,0.82,Advance,Excellent,Recursion,6
+S0678,Searching,7,0.8,10,4,68,0.08,Repeat,Poor - Not Good,Searching,7
+S0679,Graphs,10,2.4,10,2,48,0.24,Repeat,Poor - Not Good,Graphs,10
+S0680,Strings,2,6.5,10,1,21,0.65,Repeat,Good - Need Improvement,Strings,2
+S0681,Searching,7,3.8,10,5,70,0.38,Repeat,Poor - Not Good,Searching,7
+S0682,Arrays,1,6.4,10,2,20,0.64,Repeat,Good - Need Improvement,Arrays,1
+S0683,Sorting,8,8.5,10,3,82,0.85,Advance,Excellent,Trees,9
+S0684,Strings,2,8.9,10,1,39,0.89,Advance,Excellent,Stacks,3
+S0685,Queues,4,9.0,10,5,70,0.9,Advance,Excellent,Linked List,5
+S0686,Linked List,5,0.5,10,1,97,0.05,Repeat,Poor - Not Good,Linked List,5
+S0687,Linked List,5,9.0,10,5,94,0.9,Advance,Excellent,Recursion,6
+S0688,Arrays,1,1.8,10,3,12,0.18,Repeat,Poor - Not Good,Arrays,1
+S0689,Queues,4,5.9,10,4,19,0.59,Repeat,Good - Need Improvement,Queues,4
+S0690,Linked List,5,1.6,10,2,82,0.16,Repeat,Poor - Not Good,Linked List,5
+S0691,Searching,7,6.8,10,5,52,0.68,Repeat,Good - Need Improvement,Searching,7
+S0692,Searching,7,7.6,10,2,111,0.76,Repeat,Good - Need Improvement,Searching,7
+S0693,Strings,2,5.0,10,3,16,0.5,Repeat,Good - Need Improvement,Strings,2
+S0694,Strings,2,4.4,10,1,53,0.44,Repeat,Poor - Not Good,Strings,2
+S0695,Graphs,10,7.7,10,5,60,0.77,Repeat,Good - Need Improvement,Graphs,10
+S0696,Recursion,6,0.3,10,3,110,0.03,Repeat,Poor - Not Good,Recursion,6
+S0697,Sorting,8,4.9,10,3,80,0.49,Repeat,Poor - Not Good,Sorting,8
+S0698,Searching,7,4.3,10,5,94,0.43,Repeat,Poor - Not Good,Searching,7
+S0699,Searching,7,0.9,10,5,47,0.09,Repeat,Poor - Not Good,Searching,7
+S0700,Queues,4,7.1,10,1,44,0.71,Repeat,Good - Need Improvement,Queues,4
+S0701,Stacks,3,3.8,10,2,104,0.38,Repeat,Poor - Not Good,Stacks,3
+S0702,Searching,7,3.2,10,1,21,0.32,Repeat,Poor - Not Good,Searching,7
+S0703,Arrays,1,9.4,10,4,56,0.94,Advance,Excellent,Strings,2
+S0704,Linked List,5,1.0,10,1,33,0.1,Repeat,Poor - Not Good,Linked List,5
+S0705,Searching,7,4.5,10,5,75,0.45,Repeat,Poor - Not Good,Searching,7
+S0706,Searching,7,1.0,10,1,55,0.1,Repeat,Poor - Not Good,Searching,7
+S0707,Trees,9,0.9,10,5,110,0.09,Repeat,Poor - Not Good,Trees,9
+S0708,Recursion,6,8.6,10,1,47,0.86,Advance,Excellent,Searching,7
+S0709,Searching,7,3.9,10,1,102,0.39,Repeat,Poor - Not Good,Searching,7
+S0710,Trees,9,9.1,10,2,83,0.91,Advance,Excellent,Graphs,10
+S0711,Trees,9,1.7,10,4,31,0.17,Repeat,Poor - Not Good,Trees,9
+S0712,Stacks,3,2.7,10,3,73,0.27,Repeat,Poor - Not Good,Stacks,3
+S0713,Stacks,3,0.6,10,4,45,0.06,Repeat,Poor - Not Good,Stacks,3
+S0714,Searching,7,3.0,10,1,56,0.3,Repeat,Poor - Not Good,Searching,7
+S0715,Linked List,5,9.4,10,4,86,0.94,Advance,Excellent,Recursion,6
+S0716,Graphs,10,2.0,10,1,27,0.2,Repeat,Poor - Not Good,Graphs,10
+S0717,Linked List,5,0.1,10,4,52,0.01,Repeat,Poor - Not Good,Linked List,5
+S0718,Graphs,10,3.8,10,3,66,0.38,Repeat,Poor - Not Good,Graphs,10
+S0719,Recursion,6,4.3,10,5,27,0.43,Repeat,Poor - Not Good,Recursion,6
+S0720,Linked List,5,3.2,10,2,71,0.32,Repeat,Poor - Not Good,Linked List,5
+S0721,Recursion,6,1.8,10,4,50,0.18,Repeat,Poor - Not Good,Recursion,6
+S0722,Linked List,5,7.3,10,4,83,0.73,Repeat,Good - Need Improvement,Linked List,5
+S0723,Queues,4,3.3,10,3,114,0.33,Repeat,Poor - Not Good,Queues,4
+S0724,Searching,7,3.7,10,5,35,0.37,Repeat,Poor - Not Good,Searching,7
+S0725,Graphs,10,10.0,10,2,97,1.0,Advance,Excellent,Graphs,10
+S0726,Trees,9,0.3,10,4,100,0.03,Repeat,Poor - Not Good,Trees,9
+S0727,Queues,4,4.4,10,3,116,0.44,Repeat,Poor - Not Good,Queues,4
+S0728,Strings,2,8.2,10,4,96,0.82,Advance,Excellent,Stacks,3
+S0729,Sorting,8,1.4,10,3,40,0.14,Repeat,Poor - Not Good,Sorting,8
+S0730,Linked List,5,6.6,10,4,111,0.66,Repeat,Good - Need Improvement,Linked List,5
+S0731,Searching,7,0.7,10,5,71,0.07,Repeat,Poor - Not Good,Searching,7
+S0732,Graphs,10,4.0,10,5,98,0.4,Repeat,Poor - Not Good,Graphs,10
+S0733,Searching,7,5.4,10,3,99,0.54,Repeat,Good - Need Improvement,Searching,7
+S0734,Trees,9,5.9,10,1,23,0.59,Repeat,Good - Need Improvement,Trees,9
+S0735,Queues,4,6.6,10,3,31,0.66,Repeat,Good - Need Improvement,Queues,4
+S0736,Graphs,10,0.4,10,4,106,0.04,Repeat,Poor - Not Good,Graphs,10
+S0737,Recursion,6,9.7,10,4,23,0.97,Advance,Excellent,Searching,7
+S0738,Arrays,1,1.0,10,2,75,0.1,Repeat,Poor - Not Good,Arrays,1
+S0739,Trees,9,5.6,10,5,38,0.56,Repeat,Good - Need Improvement,Trees,9
+S0740,Sorting,8,3.7,10,4,108,0.37,Repeat,Poor - Not Good,Sorting,8
+S0741,Graphs,10,6.9,10,2,54,0.69,Repeat,Good - Need Improvement,Graphs,10
+S0742,Arrays,1,4.8,10,3,63,0.48,Repeat,Poor - Not Good,Arrays,1
+S0743,Strings,2,1.2,10,2,54,0.12,Repeat,Poor - Not Good,Strings,2
+S0744,Linked List,5,3.4,10,2,76,0.34,Repeat,Poor - Not Good,Linked List,5
+S0745,Sorting,8,3.5,10,1,66,0.35,Repeat,Poor - Not Good,Sorting,8
+S0746,Sorting,8,3.2,10,3,15,0.32,Repeat,Poor - Not Good,Sorting,8
+S0747,Strings,2,0.2,10,3,92,0.02,Repeat,Poor - Not Good,Strings,2
+S0748,Strings,2,6.8,10,2,104,0.68,Repeat,Good - Need Improvement,Strings,2
+S0749,Queues,4,5.2,10,5,30,0.52,Repeat,Good - Need Improvement,Queues,4
+S0750,Recursion,6,5.6,10,4,39,0.56,Repeat,Good - Need Improvement,Recursion,6
+S0751,Searching,7,6.3,10,2,91,0.63,Repeat,Good - Need Improvement,Searching,7
+S0752,Searching,7,4.0,10,5,35,0.4,Repeat,Poor - Not Good,Searching,7
+S0753,Sorting,8,5.9,10,4,10,0.59,Repeat,Good - Need Improvement,Sorting,8
+S0754,Queues,4,2.1,10,1,83,0.21,Repeat,Poor - Not Good,Queues,4
+S0755,Strings,2,8.0,10,5,33,0.8,Advance,Excellent,Stacks,3
+S0756,Recursion,6,3.3,10,4,24,0.33,Repeat,Poor - Not Good,Recursion,6
+S0757,Linked List,5,6.7,10,4,77,0.67,Repeat,Good - Need Improvement,Linked List,5
+S0758,Recursion,6,6.0,10,5,60,0.6,Repeat,Good - Need Improvement,Recursion,6
+S0759,Graphs,10,1.1,10,3,118,0.11,Repeat,Poor - Not Good,Graphs,10
+S0760,Sorting,8,6.2,10,3,88,0.62,Repeat,Good - Need Improvement,Sorting,8
+S0761,Graphs,10,0.8,10,2,50,0.08,Repeat,Poor - Not Good,Graphs,10
+S0762,Strings,2,2.4,10,1,33,0.24,Repeat,Poor - Not Good,Strings,2
+S0763,Recursion,6,6.9,10,5,59,0.69,Repeat,Good - Need Improvement,Recursion,6
+S0764,Searching,7,6.0,10,5,59,0.6,Repeat,Good - Need Improvement,Searching,7
+S0765,Searching,7,1.9,10,5,98,0.19,Repeat,Poor - Not Good,Searching,7
+S0766,Stacks,3,5.5,10,4,46,0.55,Repeat,Good - Need Improvement,Stacks,3
+S0767,Stacks,3,1.9,10,4,89,0.19,Repeat,Poor - Not Good,Stacks,3
+S0768,Arrays,1,8.7,10,1,72,0.87,Advance,Excellent,Strings,2
+S0769,Stacks,3,2.0,10,4,81,0.2,Repeat,Poor - Not Good,Stacks,3
+S0770,Trees,9,6.5,10,4,97,0.65,Repeat,Good - Need Improvement,Trees,9
+S0771,Sorting,8,4.2,10,4,72,0.42,Repeat,Poor - Not Good,Sorting,8
+S0772,Stacks,3,0.8,10,1,111,0.08,Repeat,Poor - Not Good,Stacks,3
+S0773,Queues,4,2.9,10,3,38,0.29,Repeat,Poor - Not Good,Queues,4
+S0774,Trees,9,2.9,10,4,82,0.29,Repeat,Poor - Not Good,Trees,9
+S0775,Sorting,8,5.5,10,1,83,0.55,Repeat,Good - Need Improvement,Sorting,8
+S0776,Strings,2,2.7,10,5,115,0.27,Repeat,Poor - Not Good,Strings,2
+S0777,Recursion,6,5.4,10,1,107,0.54,Repeat,Good - Need Improvement,Recursion,6
+S0778,Sorting,8,5.5,10,4,23,0.55,Repeat,Good - Need Improvement,Sorting,8
+S0779,Queues,4,3.0,10,1,67,0.3,Repeat,Poor - Not Good,Queues,4
+S0780,Linked List,5,3.5,10,1,66,0.35,Repeat,Poor - Not Good,Linked List,5
+S0781,Strings,2,7.8,10,2,36,0.78,Repeat,Good - Need Improvement,Strings,2
+S0782,Graphs,10,6.9,10,5,90,0.69,Repeat,Good - Need Improvement,Graphs,10
+S0783,Searching,7,1.7,10,2,110,0.17,Repeat,Poor - Not Good,Searching,7
+S0784,Queues,4,8.1,10,1,82,0.81,Advance,Excellent,Linked List,5
+S0785,Recursion,6,5.3,10,5,78,0.53,Repeat,Good - Need Improvement,Recursion,6
+S0786,Stacks,3,3.2,10,3,47,0.32,Repeat,Poor - Not Good,Stacks,3
+S0787,Graphs,10,2.7,10,5,96,0.27,Repeat,Poor - Not Good,Graphs,10
+S0788,Strings,2,1.4,10,4,17,0.14,Repeat,Poor - Not Good,Strings,2
+S0789,Linked List,5,8.7,10,2,99,0.87,Advance,Excellent,Recursion,6
+S0790,Stacks,3,2.5,10,3,116,0.25,Repeat,Poor - Not Good,Stacks,3
+S0791,Queues,4,7.6,10,4,72,0.76,Repeat,Good - Need Improvement,Queues,4
+S0792,Stacks,3,5.8,10,3,90,0.58,Repeat,Good - Need Improvement,Stacks,3
+S0793,Searching,7,3.8,10,1,91,0.38,Repeat,Poor - Not Good,Searching,7
+S0794,Strings,2,4.0,10,3,98,0.4,Repeat,Poor - Not Good,Strings,2
+S0795,Recursion,6,4.5,10,4,51,0.45,Repeat,Poor - Not Good,Recursion,6
+S0796,Graphs,10,0.0,10,1,103,0.0,Repeat,Poor - Not Good,Graphs,10
+S0797,Sorting,8,6.3,10,3,118,0.63,Repeat,Good - Need Improvement,Sorting,8
+S0798,Strings,2,8.0,10,4,37,0.8,Advance,Excellent,Stacks,3
+S0799,Searching,7,8.2,10,4,44,0.82,Advance,Excellent,Sorting,8
+S0800,Recursion,6,8.3,10,3,80,0.83,Advance,Excellent,Searching,7
+S0801,Graphs,10,1.3,10,4,110,0.13,Repeat,Poor - Not Good,Graphs,10
+S0802,Recursion,6,8.9,10,1,15,0.89,Advance,Excellent,Searching,7
+S0803,Strings,2,6.3,10,4,12,0.63,Repeat,Good - Need Improvement,Strings,2
+S0804,Strings,2,9.3,10,2,66,0.93,Advance,Excellent,Stacks,3
+S0805,Sorting,8,0.0,10,4,35,0.0,Repeat,Poor - Not Good,Sorting,8
+S0806,Stacks,3,8.8,10,3,30,0.88,Advance,Excellent,Queues,4
+S0807,Linked List,5,0.9,10,3,42,0.09,Repeat,Poor - Not Good,Linked List,5
+S0808,Strings,2,3.7,10,2,16,0.37,Repeat,Poor - Not Good,Strings,2
+S0809,Searching,7,6.3,10,2,64,0.63,Repeat,Good - Need Improvement,Searching,7
+S0810,Strings,2,7.0,10,1,37,0.7,Repeat,Good - Need Improvement,Strings,2
+S0811,Sorting,8,0.8,10,5,38,0.08,Repeat,Poor - Not Good,Sorting,8
+S0812,Trees,9,6.8,10,1,11,0.68,Repeat,Good - Need Improvement,Trees,9
+S0813,Recursion,6,8.2,10,4,98,0.82,Advance,Excellent,Searching,7
+S0814,Stacks,3,4.8,10,2,59,0.48,Repeat,Poor - Not Good,Stacks,3
+S0815,Strings,2,7.3,10,1,23,0.73,Repeat,Good - Need Improvement,Strings,2
+S0816,Recursion,6,3.7,10,3,27,0.37,Repeat,Poor - Not Good,Recursion,6
+S0817,Searching,7,7.7,10,2,92,0.77,Repeat,Good - Need Improvement,Searching,7
+S0818,Stacks,3,0.7,10,5,11,0.07,Repeat,Poor - Not Good,Stacks,3
+S0819,Graphs,10,6.5,10,4,54,0.65,Repeat,Good - Need Improvement,Graphs,10
+S0820,Queues,4,6.3,10,2,62,0.63,Repeat,Good - Need Improvement,Queues,4
+S0821,Graphs,10,6.9,10,2,21,0.69,Repeat,Good - Need Improvement,Graphs,10
+S0822,Strings,2,1.4,10,1,85,0.14,Repeat,Poor - Not Good,Strings,2
+S0823,Searching,7,3.5,10,4,50,0.35,Repeat,Poor - Not Good,Searching,7
+S0824,Stacks,3,2.5,10,1,41,0.25,Repeat,Poor - Not Good,Stacks,3
+S0825,Trees,9,6.0,10,5,46,0.6,Repeat,Good - Need Improvement,Trees,9
+S0826,Arrays,1,8.5,10,3,36,0.85,Advance,Excellent,Strings,2
+S0827,Trees,9,6.1,10,2,105,0.61,Repeat,Good - Need Improvement,Trees,9
+S0828,Searching,7,3.0,10,1,110,0.3,Repeat,Poor - Not Good,Searching,7
+S0829,Queues,4,4.9,10,1,40,0.49,Repeat,Poor - Not Good,Queues,4
+S0830,Sorting,8,6.4,10,1,77,0.64,Repeat,Good - Need Improvement,Sorting,8
+S0831,Arrays,1,9.9,10,3,26,0.99,Advance,Excellent,Strings,2
+S0832,Searching,7,8.6,10,5,63,0.86,Advance,Excellent,Sorting,8
+S0833,Recursion,6,5.5,10,2,107,0.55,Repeat,Good - Need Improvement,Recursion,6
+S0834,Sorting,8,9.5,10,1,12,0.95,Advance,Excellent,Trees,9
+S0835,Graphs,10,0.7,10,3,37,0.07,Repeat,Poor - Not Good,Graphs,10
+S0836,Arrays,1,9.2,10,4,74,0.92,Advance,Excellent,Strings,2
+S0837,Linked List,5,6.3,10,5,108,0.63,Repeat,Good - Need Improvement,Linked List,5
+S0838,Searching,7,4.2,10,4,20,0.42,Repeat,Poor - Not Good,Searching,7
+S0839,Trees,9,5.4,10,2,45,0.54,Repeat,Good - Need Improvement,Trees,9
+S0840,Strings,2,3.1,10,5,36,0.31,Repeat,Poor - Not Good,Strings,2
+S0841,Stacks,3,5.4,10,4,85,0.54,Repeat,Good - Need Improvement,Stacks,3
+S0842,Strings,2,3.1,10,4,103,0.31,Repeat,Poor - Not Good,Strings,2
+S0843,Queues,4,0.6,10,1,65,0.06,Repeat,Poor - Not Good,Queues,4
+S0844,Strings,2,4.5,10,5,17,0.45,Repeat,Poor - Not Good,Strings,2
+S0845,Linked List,5,6.7,10,2,25,0.67,Repeat,Good - Need Improvement,Linked List,5
+S0846,Arrays,1,7.1,10,1,30,0.71,Repeat,Good - Need Improvement,Arrays,1
+S0847,Sorting,8,9.5,10,5,76,0.95,Advance,Excellent,Trees,9
+S0848,Linked List,5,1.7,10,2,105,0.17,Repeat,Poor - Not Good,Linked List,5
+S0849,Linked List,5,7.3,10,1,108,0.73,Repeat,Good - Need Improvement,Linked List,5
+S0850,Arrays,1,3.4,10,4,44,0.34,Repeat,Poor - Not Good,Arrays,1
+S0851,Trees,9,0.6,10,5,90,0.06,Repeat,Poor - Not Good,Trees,9
+S0852,Strings,2,5.0,10,5,56,0.5,Repeat,Good - Need Improvement,Strings,2
+S0853,Arrays,1,5.0,10,5,31,0.5,Repeat,Good - Need Improvement,Arrays,1
+S0854,Recursion,6,1.6,10,1,83,0.16,Repeat,Poor - Not Good,Recursion,6
+S0855,Strings,2,2.3,10,5,10,0.23,Repeat,Poor - Not Good,Strings,2
+S0856,Arrays,1,8.6,10,1,41,0.86,Advance,Excellent,Strings,2
+S0857,Arrays,1,4.7,10,4,29,0.47,Repeat,Poor - Not Good,Arrays,1
+S0858,Stacks,3,9.3,10,1,80,0.93,Advance,Excellent,Queues,4
+S0859,Searching,7,2.2,10,2,63,0.22,Repeat,Poor - Not Good,Searching,7
+S0860,Recursion,6,2.7,10,1,83,0.27,Repeat,Poor - Not Good,Recursion,6
+S0861,Recursion,6,1.2,10,1,32,0.12,Repeat,Poor - Not Good,Recursion,6
+S0862,Queues,4,8.0,10,1,61,0.8,Advance,Excellent,Linked List,5
+S0863,Strings,2,8.8,10,3,109,0.88,Advance,Excellent,Stacks,3
+S0864,Linked List,5,3.3,10,5,68,0.33,Repeat,Poor - Not Good,Linked List,5
+S0865,Arrays,1,3.7,10,3,82,0.37,Repeat,Poor - Not Good,Arrays,1
+S0866,Linked List,5,7.4,10,2,69,0.74,Repeat,Good - Need Improvement,Linked List,5
+S0867,Recursion,6,5.9,10,4,108,0.59,Repeat,Good - Need Improvement,Recursion,6
+S0868,Queues,4,7.3,10,5,107,0.73,Repeat,Good - Need Improvement,Queues,4
+S0869,Queues,4,1.5,10,4,13,0.15,Repeat,Poor - Not Good,Queues,4
+S0870,Queues,4,5.4,10,1,52,0.54,Repeat,Good - Need Improvement,Queues,4
+S0871,Arrays,1,7.6,10,4,118,0.76,Repeat,Good - Need Improvement,Arrays,1
+S0872,Linked List,5,1.0,10,5,40,0.1,Repeat,Poor - Not Good,Linked List,5
+S0873,Searching,7,4.9,10,1,28,0.49,Repeat,Poor - Not Good,Searching,7
+S0874,Linked List,5,0.9,10,2,118,0.09,Repeat,Poor - Not Good,Linked List,5
+S0875,Trees,9,4.1,10,3,68,0.41,Repeat,Poor - Not Good,Trees,9
+S0876,Strings,2,5.8,10,5,27,0.58,Repeat,Good - Need Improvement,Strings,2
+S0877,Searching,7,0.7,10,5,17,0.07,Repeat,Poor - Not Good,Searching,7
+S0878,Searching,7,6.6,10,2,40,0.66,Repeat,Good - Need Improvement,Searching,7
+S0879,Linked List,5,2.6,10,3,112,0.26,Repeat,Poor - Not Good,Linked List,5
+S0880,Searching,7,7.0,10,3,50,0.7,Repeat,Good - Need Improvement,Searching,7
+S0881,Sorting,8,2.7,10,1,35,0.27,Repeat,Poor - Not Good,Sorting,8
+S0882,Stacks,3,7.8,10,5,23,0.78,Repeat,Good - Need Improvement,Stacks,3
+S0883,Stacks,3,1.1,10,4,69,0.11,Repeat,Poor - Not Good,Stacks,3
+S0884,Recursion,6,4.1,10,5,55,0.41,Repeat,Poor - Not Good,Recursion,6
+S0885,Queues,4,4.5,10,4,43,0.45,Repeat,Poor - Not Good,Queues,4
+S0886,Strings,2,0.9,10,3,115,0.09,Repeat,Poor - Not Good,Strings,2
+S0887,Graphs,10,0.4,10,3,28,0.04,Repeat,Poor - Not Good,Graphs,10
+S0888,Strings,2,7.1,10,3,60,0.71,Repeat,Good - Need Improvement,Strings,2
+S0889,Trees,9,0.5,10,3,43,0.05,Repeat,Poor - Not Good,Trees,9
+S0890,Stacks,3,0.3,10,4,119,0.03,Repeat,Poor - Not Good,Stacks,3
+S0891,Sorting,8,5.6,10,5,41,0.56,Repeat,Good - Need Improvement,Sorting,8
+S0892,Strings,2,4.6,10,2,25,0.46,Repeat,Poor - Not Good,Strings,2
+S0893,Arrays,1,0.6,10,2,26,0.06,Repeat,Poor - Not Good,Arrays,1
+S0894,Queues,4,8.2,10,3,97,0.82,Advance,Excellent,Linked List,5
+S0895,Strings,2,5.8,10,3,114,0.58,Repeat,Good - Need Improvement,Strings,2
+S0896,Strings,2,0.2,10,1,35,0.02,Repeat,Poor - Not Good,Strings,2
+S0897,Sorting,8,8.1,10,1,118,0.81,Advance,Excellent,Trees,9
+S0898,Recursion,6,1.2,10,4,16,0.12,Repeat,Poor - Not Good,Recursion,6
+S0899,Stacks,3,9.2,10,4,115,0.92,Advance,Excellent,Queues,4
+S0900,Searching,7,5.0,10,4,97,0.5,Repeat,Good - Need Improvement,Searching,7
+S0901,Searching,7,1.7,10,2,33,0.17,Repeat,Poor - Not Good,Searching,7
+S0902,Linked List,5,2.8,10,2,14,0.28,Repeat,Poor - Not Good,Linked List,5
+S0903,Graphs,10,6.2,10,2,92,0.62,Repeat,Good - Need Improvement,Graphs,10
+S0904,Linked List,5,5.0,10,5,71,0.5,Repeat,Good - Need Improvement,Linked List,5
+S0905,Arrays,1,0.9,10,4,27,0.09,Repeat,Poor - Not Good,Arrays,1
+S0906,Searching,7,2.0,10,5,41,0.2,Repeat,Poor - Not Good,Searching,7
+S0907,Trees,9,7.9,10,4,110,0.79,Repeat,Good - Need Improvement,Trees,9
+S0908,Recursion,6,4.8,10,4,54,0.48,Repeat,Poor - Not Good,Recursion,6
+S0909,Graphs,10,5.0,10,4,44,0.5,Repeat,Good - Need Improvement,Graphs,10
+S0910,Stacks,3,0.3,10,5,38,0.03,Repeat,Poor - Not Good,Stacks,3
+S0911,Arrays,1,9.0,10,3,17,0.9,Advance,Excellent,Strings,2
+S0912,Sorting,8,5.3,10,5,39,0.53,Repeat,Good - Need Improvement,Sorting,8
+S0913,Stacks,3,1.0,10,2,44,0.1,Repeat,Poor - Not Good,Stacks,3
+S0914,Trees,9,8.2,10,1,107,0.82,Advance,Excellent,Graphs,10
+S0915,Queues,4,5.8,10,4,55,0.58,Repeat,Good - Need Improvement,Queues,4
+S0916,Stacks,3,1.8,10,5,50,0.18,Repeat,Poor - Not Good,Stacks,3
+S0917,Recursion,6,9.1,10,1,100,0.91,Advance,Excellent,Searching,7
+S0918,Recursion,6,9.5,10,5,28,0.95,Advance,Excellent,Searching,7
+S0919,Graphs,10,9.5,10,4,79,0.95,Advance,Excellent,Graphs,10
+S0920,Linked List,5,1.8,10,1,21,0.18,Repeat,Poor - Not Good,Linked List,5
+S0921,Arrays,1,2.3,10,2,12,0.23,Repeat,Poor - Not Good,Arrays,1
+S0922,Trees,9,4.8,10,3,88,0.48,Repeat,Poor - Not Good,Trees,9
+S0923,Queues,4,8.1,10,3,101,0.81,Advance,Excellent,Linked List,5
+S0924,Stacks,3,9.2,10,3,17,0.92,Advance,Excellent,Queues,4
+S0925,Arrays,1,1.5,10,2,109,0.15,Repeat,Poor - Not Good,Arrays,1
+S0926,Strings,2,8.5,10,3,19,0.85,Advance,Excellent,Stacks,3
+S0927,Recursion,6,7.0,10,4,85,0.7,Repeat,Good - Need Improvement,Recursion,6
+S0928,Strings,2,3.4,10,3,27,0.34,Repeat,Poor - Not Good,Strings,2
+S0929,Stacks,3,7.3,10,4,111,0.73,Repeat,Good - Need Improvement,Stacks,3
+S0930,Sorting,8,6.5,10,2,100,0.65,Repeat,Good - Need Improvement,Sorting,8
+S0931,Trees,9,6.9,10,5,110,0.69,Repeat,Good - Need Improvement,Trees,9
+S0932,Recursion,6,2.2,10,5,114,0.22,Repeat,Poor - Not Good,Recursion,6
+S0933,Stacks,3,3.8,10,3,26,0.38,Repeat,Poor - Not Good,Stacks,3
+S0934,Stacks,3,7.3,10,5,60,0.73,Repeat,Good - Need Improvement,Stacks,3
+S0935,Graphs,10,0.3,10,5,50,0.03,Repeat,Poor - Not Good,Graphs,10
+S0936,Graphs,10,2.2,10,5,23,0.22,Repeat,Poor - Not Good,Graphs,10
+S0937,Sorting,8,1.4,10,1,40,0.14,Repeat,Poor - Not Good,Sorting,8
+S0938,Recursion,6,9.8,10,2,91,0.98,Advance,Excellent,Searching,7
+S0939,Strings,2,8.2,10,3,67,0.82,Advance,Excellent,Stacks,3
+S0940,Arrays,1,2.7,10,2,98,0.27,Repeat,Poor - Not Good,Arrays,1
+S0941,Strings,2,3.5,10,1,102,0.35,Repeat,Poor - Not Good,Strings,2
+S0942,Arrays,1,0.5,10,4,103,0.05,Repeat,Poor - Not Good,Arrays,1
+S0943,Searching,7,9.7,10,4,73,0.97,Advance,Excellent,Sorting,8
+S0944,Searching,7,3.5,10,4,22,0.35,Repeat,Poor - Not Good,Searching,7
+S0945,Sorting,8,7.9,10,5,93,0.79,Repeat,Good - Need Improvement,Sorting,8
+S0946,Queues,4,1.6,10,1,112,0.16,Repeat,Poor - Not Good,Queues,4
+S0947,Arrays,1,2.9,10,3,43,0.29,Repeat,Poor - Not Good,Arrays,1
+S0948,Strings,2,0.7,10,2,58,0.07,Repeat,Poor - Not Good,Strings,2
+S0949,Stacks,3,7.3,10,5,21,0.73,Repeat,Good - Need Improvement,Stacks,3
+S0950,Recursion,6,5.9,10,5,71,0.59,Repeat,Good - Need Improvement,Recursion,6
+S0951,Arrays,1,4.3,10,2,87,0.43,Repeat,Poor - Not Good,Arrays,1
+S0952,Searching,7,1.6,10,1,52,0.16,Repeat,Poor - Not Good,Searching,7
+S0953,Queues,4,9.7,10,4,99,0.97,Advance,Excellent,Linked List,5
+S0954,Trees,9,7.2,10,5,43,0.72,Repeat,Good - Need Improvement,Trees,9
+S0955,Linked List,5,3.0,10,1,16,0.3,Repeat,Poor - Not Good,Linked List,5
+S0956,Searching,7,5.7,10,4,29,0.57,Repeat,Good - Need Improvement,Searching,7
+S0957,Arrays,1,3.6,10,4,21,0.36,Repeat,Poor - Not Good,Arrays,1
+S0958,Linked List,5,8.2,10,5,71,0.82,Advance,Excellent,Recursion,6
+S0959,Queues,4,1.0,10,2,31,0.1,Repeat,Poor - Not Good,Queues,4
+S0960,Linked List,5,9.8,10,4,118,0.98,Advance,Excellent,Recursion,6
+S0961,Strings,2,3.1,10,4,70,0.31,Repeat,Poor - Not Good,Strings,2
+S0962,Sorting,8,8.9,10,3,21,0.89,Advance,Excellent,Trees,9
+S0963,Trees,9,3.9,10,3,58,0.39,Repeat,Poor - Not Good,Trees,9
+S0964,Recursion,6,1.9,10,1,43,0.19,Repeat,Poor - Not Good,Recursion,6
+S0965,Sorting,8,4.7,10,2,117,0.47,Repeat,Poor - Not Good,Sorting,8
+S0966,Linked List,5,5.6,10,2,106,0.56,Repeat,Good - Need Improvement,Linked List,5
+S0967,Strings,2,0.9,10,3,113,0.09,Repeat,Poor - Not Good,Strings,2
+S0968,Trees,9,4.1,10,5,39,0.41,Repeat,Poor - Not Good,Trees,9
+S0969,Trees,9,0.6,10,4,114,0.06,Repeat,Poor - Not Good,Trees,9
+S0970,Trees,9,4.2,10,5,97,0.42,Repeat,Poor - Not Good,Trees,9
+S0971,Sorting,8,5.7,10,2,70,0.57,Repeat,Good - Need Improvement,Sorting,8
+S0972,Linked List,5,0.8,10,1,74,0.08,Repeat,Poor - Not Good,Linked List,5
+S0973,Graphs,10,9.0,10,5,96,0.9,Advance,Excellent,Graphs,10
+S0974,Graphs,10,1.5,10,4,32,0.15,Repeat,Poor - Not Good,Graphs,10
+S0975,Stacks,3,9.7,10,2,26,0.97,Advance,Excellent,Queues,4
+S0976,Arrays,1,4.2,10,4,35,0.42,Repeat,Poor - Not Good,Arrays,1
+S0977,Stacks,3,8.3,10,3,50,0.83,Advance,Excellent,Queues,4
+S0978,Strings,2,0.9,10,5,60,0.09,Repeat,Poor - Not Good,Strings,2
+S0979,Trees,9,3.3,10,3,76,0.33,Repeat,Poor - Not Good,Trees,9
+S0980,Sorting,8,9.2,10,1,110,0.92,Advance,Excellent,Trees,9
+S0981,Graphs,10,5.9,10,4,24,0.59,Repeat,Good - Need Improvement,Graphs,10
+S0982,Searching,7,1.5,10,5,85,0.15,Repeat,Poor - Not Good,Searching,7
+S0983,Graphs,10,7.6,10,1,23,0.76,Repeat,Good - Need Improvement,Graphs,10
+S0984,Graphs,10,7.8,10,3,78,0.78,Repeat,Good - Need Improvement,Graphs,10
+S0985,Recursion,6,8.8,10,3,59,0.88,Advance,Excellent,Searching,7
+S0986,Sorting,8,5.7,10,4,14,0.57,Repeat,Good - Need Improvement,Sorting,8
+S0987,Stacks,3,2.8,10,2,89,0.28,Repeat,Poor - Not Good,Stacks,3
+S0988,Graphs,10,6.8,10,4,14,0.68,Repeat,Good - Need Improvement,Graphs,10
+S0989,Searching,7,8.9,10,3,98,0.89,Advance,Excellent,Sorting,8
+S0990,Queues,4,0.5,10,4,44,0.05,Repeat,Poor - Not Good,Queues,4
+S0991,Recursion,6,0.2,10,3,49,0.02,Repeat,Poor - Not Good,Recursion,6
+S0992,Linked List,5,8.4,10,1,39,0.84,Advance,Excellent,Recursion,6
+S0993,Stacks,3,3.0,10,4,109,0.3,Repeat,Poor - Not Good,Stacks,3
+S0994,Recursion,6,2.7,10,4,87,0.27,Repeat,Poor - Not Good,Recursion,6
+S0995,Strings,2,1.9,10,2,115,0.19,Repeat,Poor - Not Good,Strings,2
+S0996,Searching,7,7.4,10,5,57,0.74,Repeat,Good - Need Improvement,Searching,7
+S0997,Arrays,1,5.2,10,2,18,0.52,Repeat,Good - Need Improvement,Arrays,1
+S0998,Linked List,5,7.1,10,4,27,0.71,Repeat,Good - Need Improvement,Linked List,5
+S0999,Trees,9,8.8,10,1,32,0.88,Advance,Excellent,Graphs,10
+S1000,Queues,4,8.8,10,2,117,0.88,Advance,Excellent,Linked List,5
